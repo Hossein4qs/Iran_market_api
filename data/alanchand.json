@@ -5,8 +5,8 @@
     "url": "https://alanchand.com"
   },
   "unit": "تومان (مگر آنکه در آیتم unit=usd باشد)",
-  "updated_at_utc": "2026-11-28T21:28:55+00:00",
-  "updated_at_tehran": "2026-11-29T00:58:55+03:30",
+  "updated_at_utc": "2026-11-29T02:30:08+00:00",
+  "updated_at_tehran": "2026-11-29T06:00:08+03:30",
   "categories": {
     "currency": {
       "title": "ارز",
@@ -61,7 +61,7 @@
           "buy": 383100,
           "sell": 0,
           "price": 191550,
-          "per_usd": 0.763
+          "per_usd": 0.764
         },
         {
           "tag": "currency:45,160",
@@ -271,17 +271,17 @@
           "buy": 29660,
           "sell": 0,
           "price": 14830,
-          "per_usd": 9.8
+          "per_usd": 9.81
         },
         {
-          "tag": "currency:163,920",
-          "symbol": "163,920",
-          "name": "۱۶۳,۹۲۰",
+          "tag": "currency:164,000",
+          "symbol": "164,000",
+          "name": "۱۶۴,۰۰۰",
           "quantity": 1,
-          "buy": 159000,
-          "sell": 0.02,
-          "price": 79500.01,
-          "per_usd": 1.83
+          "buy": 159080,
+          "sell": 0.07,
+          "price": 79540.035,
+          "per_usd": 1.829
         },
         {
           "tag": "currency:232,380",
