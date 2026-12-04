@@ -87,7 +87,7 @@ const COLS = {
 let data = [], curSrc, curCat;
 
 // فایل هر منبع data/<id>.json است؛ با افزودن منبع جدید، id آن را اینجا هم اضافه کن
-const SOURCE_IDS = ["alanchand", "rialnerkh"];
+const SOURCE_IDS = ["rialnerkh", "alanchand"];
 
 async function loadSource(id) {
   const r = await fetch(`data/${id}.json?t=${Date.now()}`);
