@@ -5,8 +5,8 @@
     "url": "https://alanchand.com"
   },
   "unit": "تومان (مگر آنکه در آیتم unit=usd باشد)",
-  "updated_at_utc": "2026-12-04T23:39:19+00:00",
-  "updated_at_tehran": "2026-12-05T03:09:19+03:30",
+  "updated_at_utc": "2026-12-05T04:44:34+00:00",
+  "updated_at_tehran": "2026-12-05T08:14:34+03:30",
   "categories": {
     "currency": {
       "title": "ارز",
@@ -114,13 +114,13 @@
           "per_usd": 16.72
         },
         {
-          "tag": "currency:72,220",
-          "symbol": "72,220",
-          "name": "۷۲,۲۲۰",
+          "tag": "currency:72,200",
+          "symbol": "72,200",
+          "name": "۷۲,۲۰۰",
           "quantity": 1,
-          "buy": 70060,
-          "sell": 0,
-          "price": 35030,
+          "buy": 70040,
+          "sell": 0.03,
+          "price": 35020.015,
           "per_usd": 4.19
         },
         {
@@ -234,13 +234,13 @@
           "per_usd": 10.37
         },
         {
-          "tag": "currency:354,800",
-          "symbol": "354,800",
-          "name": "۳۵۴,۸۰۰",
+          "tag": "currency:354,900",
+          "symbol": "354,900",
+          "name": "۳۵۴,۹۰۰",
           "quantity": 1,
-          "buy": 347700,
-          "sell": 0.06,
-          "price": 173850.03,
+          "buy": 347800,
+          "sell": 0.03,
+          "price": 173900.015,
           "per_usd": 0.852
         },
         {
@@ -254,13 +254,13 @@
           "per_usd": 3.64
         },
         {
-          "tag": "currency:22,940",
-          "symbol": "22,940",
-          "name": "۲۲,۹۴۰",
+          "tag": "currency:22,950",
+          "symbol": "22,950",
+          "name": "۲۲,۹۵۰",
           "quantity": 1,
-          "buy": 22480,
-          "sell": 0.04,
-          "price": 11240.02,
+          "buy": 22490,
+          "sell": 0,
+          "price": 11245,
           "per_usd": 13.18
         },
         {
@@ -284,14 +284,14 @@
           "per_usd": 1.859
         },
         {
-          "tag": "currency:233,420",
-          "symbol": "233,420",
-          "name": "۲۳۳,۴۲۰",
+          "tag": "currency:233,440",
+          "symbol": "233,440",
+          "name": "۲۳۳,۴۴۰",
           "quantity": 1,
-          "buy": 226420,
+          "buy": 226440,
           "sell": 0.03,
-          "price": 113210.015,
-          "per_usd": 1.296
+          "price": 113220.015,
+          "per_usd": 1.295
         },
         {
           "tag": "currency:38,600",
