@@ -5,8 +5,8 @@
     "url": "https://alanchand.com"
   },
   "unit": "تومان (مگر آنکه در آیتم unit=usd باشد)",
-  "updated_at_utc": "2026-12-18T01:47:37+00:00",
-  "updated_at_tehran": "2026-12-18T05:17:37+03:30",
+  "updated_at_utc": "2026-12-18T07:39:43+00:00",
+  "updated_at_tehran": "2026-12-18T11:09:43+03:30",
   "categories": {
     "currency": {
       "title": "ارز",
@@ -24,14 +24,14 @@
           "per_usd": null
         },
         {
-          "tag": "currency:310,200",
-          "symbol": "310,200",
-          "name": "۳۱۰,۲۰۰",
+          "tag": "currency:309,800",
+          "symbol": "309,800",
+          "name": "۳۰۹,۸۰۰",
           "quantity": 1,
-          "buy": 307100,
+          "buy": 306700,
           "sell": 0.06,
-          "price": 153550.03,
-          "per_usd": 0.931
+          "price": 153350.03,
+          "per_usd": 0.933
         },
         {
           "tag": "currency:78,660",
@@ -64,34 +64,34 @@
           "per_usd": 0.781
         },
         {
-          "tag": "currency:43,180",
-          "symbol": "43,180",
-          "name": "۴۳,۱۸۰",
+          "tag": "currency:43,200",
+          "symbol": "43,200",
+          "name": "۴۳,۲۰۰",
           "quantity": 1,
-          "buy": 42320,
-          "sell": 0,
-          "price": 21160,
-          "per_usd": 6.71
+          "buy": 42340,
+          "sell": 0.05,
+          "price": 21170.025,
+          "per_usd": 6.7
         },
         {
-          "tag": "currency:200,300",
-          "symbol": "200,300",
-          "name": "۲۰۰,۳۰۰",
+          "tag": "currency:200,200",
+          "symbol": "200,200",
+          "name": "۲۰۰,۲۰۰",
           "quantity": 1,
-          "buy": 197300,
-          "sell": 0.1,
-          "price": 98650.05,
-          "per_usd": 1.442
+          "buy": 197200,
+          "sell": 0.05,
+          "price": 98600.025,
+          "per_usd": 1.443
         },
         {
-          "tag": "currency:186,500",
-          "symbol": "186,500",
-          "name": "۱۸۶,۵۰۰",
+          "tag": "currency:186,900",
+          "symbol": "186,900",
+          "name": "۱۸۶,۹۰۰",
           "quantity": 1,
-          "buy": 183700,
-          "sell": 0.11,
-          "price": 91850.055,
-          "per_usd": 1.549
+          "buy": 184100,
+          "sell": 0.32,
+          "price": 92050.16,
+          "per_usd": 1.546
         },
         {
           "tag": "currency:3,465",
@@ -114,24 +114,24 @@
           "per_usd": 16.84
         },
         {
-          "tag": "currency:69,300",
-          "symbol": "69,300",
-          "name": "۶۹,۳۰۰",
+          "tag": "currency:69,140",
+          "symbol": "69,140",
+          "name": "۶۹,۱۴۰",
           "quantity": 1,
-          "buy": 67220,
-          "sell": 0.32,
-          "price": 33610.16,
-          "per_usd": 4.17
+          "buy": 67060,
+          "sell": 0.09,
+          "price": 33530.045,
+          "per_usd": 4.18
         },
         {
-          "tag": "currency:111,300",
-          "symbol": "111,300",
-          "name": "۱۱۱,۳۰۰",
+          "tag": "currency:111,800",
+          "symbol": "111,800",
+          "name": "۱۱۱,۸۰۰",
           "quantity": 1,
-          "buy": 109100,
-          "sell": 0.36,
-          "price": 54550.18,
-          "per_usd": 2.6
+          "buy": 109600,
+          "sell": 0.09,
+          "price": 54800.045,
+          "per_usd": 2.59
         },
         {
           "tag": "currency:169,900",
@@ -144,24 +144,24 @@
           "per_usd": 1.7
         },
         {
-          "tag": "currency:80,520",
-          "symbol": "80,520",
-          "name": "۸۰,۵۲۰",
+          "tag": "currency:80,920",
+          "symbol": "80,920",
+          "name": "۸۰,۹۲۰",
           "quantity": 1,
-          "buy": 78900,
-          "sell": 0,
-          "price": 39450,
-          "per_usd": 3.59
+          "buy": 79300,
+          "sell": 0.5,
+          "price": 39650.25,
+          "per_usd": 3.57
         },
         {
-          "tag": "currency:8,480",
-          "symbol": "8,480",
-          "name": "۸,۴۸۰",
+          "tag": "currency:8,450",
+          "symbol": "8,450",
+          "name": "۸,۴۵۰",
           "quantity": 1,
-          "buy": 8310,
-          "sell": 0,
-          "price": 4155,
-          "per_usd": 34.1
+          "buy": 8280,
+          "sell": 0.35,
+          "price": 4140.175,
+          "per_usd": 34.2
         },
         {
           "tag": "currency:750,300",
@@ -181,7 +181,7 @@
           "buy": 3070,
           "sell": 0,
           "price": 1535,
-          "per_usd": 92.3
+          "per_usd": 92.4
         },
         {
           "tag": "currency:1,047",
@@ -194,13 +194,13 @@
           "per_usd": 276
         },
         {
-          "tag": "currency:179,100",
-          "symbol": "179,100",
-          "name": "۱۷۹,۱۰۰",
+          "tag": "currency:179,200",
+          "symbol": "179,200",
+          "name": "۱۷۹,۲۰۰",
           "quantity": 1,
-          "buy": 175500,
-          "sell": 0.11,
-          "price": 87750.055,
+          "buy": 175600,
+          "sell": 0.17,
+          "price": 87800.085,
           "per_usd": 1.613
         },
         {
@@ -224,73 +224,73 @@
           "per_usd": 67.1
         },
         {
-          "tag": "currency:27,440",
-          "symbol": "27,440",
-          "name": "۲۷,۴۴۰",
+          "tag": "currency:27,420",
+          "symbol": "27,420",
+          "name": "۲۷,۴۲۰",
           "quantity": 1,
-          "buy": 26900,
-          "sell": 0.15,
-          "price": 13450.075,
-          "per_usd": 10.53
+          "buy": 26880,
+          "sell": 0.07,
+          "price": 13440.035,
+          "per_usd": 10.54
         },
         {
-          "tag": "currency:333,700",
-          "symbol": "333,700",
-          "name": "۳۳۳,۷۰۰",
+          "tag": "currency:333,500",
+          "symbol": "333,500",
+          "name": "۳۳۳,۵۰۰",
           "quantity": 1,
-          "buy": 327000,
-          "sell": 0.12,
-          "price": 163500.06,
+          "buy": 326800,
+          "sell": 0.06,
+          "price": 163400.03,
           "per_usd": 0.866
         },
         {
-          "tag": "currency:79,200",
-          "symbol": "79,200",
-          "name": "۷۹,۲۰۰",
+          "tag": "currency:79,540",
+          "symbol": "79,540",
+          "name": "۷۹,۵۴۰",
           "quantity": 1,
-          "buy": 77620,
-          "sell": 0.13,
-          "price": 38810.065,
-          "per_usd": 3.65
+          "buy": 77940,
+          "sell": 0.3,
+          "price": 38970.15,
+          "per_usd": 3.63
         },
         {
-          "tag": "currency:21,530",
-          "symbol": "21,530",
-          "name": "۲۱,۵۳۰",
+          "tag": "currency:21,500",
+          "symbol": "21,500",
+          "name": "۲۱,۵۰۰",
           "quantity": 1,
-          "buy": 21100,
-          "sell": 0.09,
-          "price": 10550.045,
-          "per_usd": 13.42
+          "buy": 21070,
+          "sell": 0.23,
+          "price": 10535.115,
+          "per_usd": 13.44
         },
         {
-          "tag": "currency:28,860",
-          "symbol": "28,860",
-          "name": "۲۸,۸۶۰",
+          "tag": "currency:28,880",
+          "symbol": "28,880",
+          "name": "۲۸,۸۸۰",
           "quantity": 1,
-          "buy": 28000,
-          "sell": 0.07,
-          "price": 14000.035,
-          "per_usd": 10.01
+          "buy": 28020,
+          "sell": 0.14,
+          "price": 14010.07,
+          "per_usd": 10
         },
         {
-          "tag": "currency:154,680",
-          "symbol": "154,680",
-          "name": "۱۵۴,۶۸۰",
+          "tag": "currency:154,640",
+          "symbol": "154,640",
+          "name": "۱۵۴,۶۴۰",
           "quantity": 1,
-          "buy": 150040,
-          "sell": 0.1,
-          "price": 75020.05,
+          "buy": 150000,
+          "sell": 0.08,
+          "price": 75000.04,
           "per_usd": 1.868
         },
         {
-          "tag": "currency:222,080",
-          "symbol": "222,080",
-          "name": "۲۲۲,۰۸۰",
+          "tag": "currency:222,020",
+          "symbol": "222,020",
+          "name": "۲۲۲,۰۲۰",
           "quantity": 1,
-          "buy": 215420,
-          "sell": 0.03,
-          "price": 107710.015,
+          "buy": 215360,
+          "sell": 0,
+          "price": 107680,
           "per_usd": 1.301
         },
         {
@@ -304,44 +304,44 @@
           "per_usd": 7.83
         },
         {
-          "tag": "currency:934,080",
-          "symbol": "934,080",
-          "name": "۹۳۴,۰۸۰",
+          "tag": "currency:923,300",
+          "symbol": "923,300",
+          "name": "۹۲۳,۳۰۰",
           "quantity": 1,
-          "buy": 906060,
-          "sell": 0.01,
-          "price": 453030.005,
-          "per_usd": 0.309
+          "buy": 895600,
+          "sell": 1.17,
+          "price": 447800.585,
+          "per_usd": 0.313
         },
         {
-          "tag": "currency:41,500",
-          "symbol": "41,500",
-          "name": "۴۱,۵۰۰",
+          "tag": "currency:41,440",
+          "symbol": "41,440",
+          "name": "۴۱,۴۴۰",
           "quantity": 1,
-          "buy": 40260,
-          "sell": 0.1,
-          "price": 20130.05,
-          "per_usd": 6.96
+          "buy": 40200,
+          "sell": 0.05,
+          "price": 20100.025,
+          "per_usd": 6.97
         },
         {
-          "tag": "currency:766,200",
-          "symbol": "766,200",
-          "name": "۷۶۶,۲۰۰",
+          "tag": "currency:767,380",
+          "symbol": "767,380",
+          "name": "۷۶۷,۳۸۰",
           "quantity": 1,
-          "buy": 743220,
-          "sell": 0,
-          "price": 371610,
+          "buy": 744360,
+          "sell": 0.15,
+          "price": 372180.075,
           "per_usd": 0.377
         },
         {
-          "tag": "currency:31,160",
-          "symbol": "31,160",
-          "name": "۳۱,۱۶۰",
+          "tag": "currency:31,360",
+          "symbol": "31,360",
+          "name": "۳۱,۳۶۰",
           "quantity": 1,
-          "buy": 30220,
-          "sell": 0,
-          "price": 15110,
-          "per_usd": 9.27
+          "buy": 30420,
+          "sell": 0.64,
+          "price": 15210.32,
+          "per_usd": 9.21
         },
         {
           "tag": "currency:16,060",
@@ -374,24 +374,24 @@
           "per_usd": 1.585
         },
         {
-          "tag": "currency:50,980",
-          "symbol": "50,980",
-          "name": "۵۰,۹۸۰",
+          "tag": "currency:50,960",
+          "symbol": "50,960",
+          "name": "۵۰,۹۶۰",
           "quantity": 1,
-          "buy": 49460,
-          "sell": 0.16,
-          "price": 24730.08,
+          "buy": 49440,
+          "sell": 0.12,
+          "price": 24720.06,
           "per_usd": 5.67
         },
         {
-          "tag": "currency:179",
-          "symbol": "179",
-          "name": "۱۷۹",
+          "tag": "currency:178",
+          "symbol": "178",
+          "name": "۱۷۸",
           "quantity": 1,
-          "buy": 174,
-          "sell": 0.56,
-          "price": 87.28,
-          "per_usd": 1618
+          "buy": 173,
+          "sell": 0,
+          "price": 86.5,
+          "per_usd": 1619
         },
         {
           "tag": "currency:288,200",
@@ -441,142 +441,10 @@
       "site_updated": null,
       "items": [
         {
-          "tag": "gold:25,139,660",
-          "symbol": "25,139,660",
-          "name": "۲۵,۱۳۹,۶۶۰",
-          "price": 27710,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,167,370",
-          "symbol": "25,167,370",
-          "name": "۲۵,۱۶۷,۳۷۰",
-          "price": 4620,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,162,750",
-          "symbol": "25,162,750",
-          "name": "۲۵,۱۶۲,۷۵۰",
-          "price": 11540,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,151,210",
-          "symbol": "25,151,210",
-          "name": "۲۵,۱۵۱,۲۱۰",
-          "price": 23090,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,128,120",
-          "symbol": "25,128,120",
-          "name": "۲۵,۱۲۸,۱۲۰",
-          "price": 34630,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,093,490",
-          "symbol": "25,093,490",
-          "name": "۲۵,۰۹۳,۴۹۰",
-          "price": 18470,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,111,960",
-          "symbol": "25,111,960",
-          "name": "۲۵,۱۱۱,۹۶۰",
-          "price": 36930,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,075,030",
-          "symbol": "25,075,030",
-          "name": "۲۵,۰۷۵,۰۳۰",
-          "price": 4620,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,070,410",
-          "symbol": "25,070,410",
-          "name": "۲۵,۰۷۰,۴۱۰",
-          "price": 23090,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,047,320",
-          "symbol": "25,047,320",
-          "name": "۲۵,۰۴۷,۳۲۰",
-          "price": 27700,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,019,620",
-          "symbol": "25,019,620",
-          "name": "۲۵,۰۱۹,۶۲۰",
-          "price": 16160,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
           "tag": "gold:25,035,780",
           "symbol": "25,035,780",
           "name": "۲۵,۰۳۵,۷۸۰",
-          "price": 23080,
+          "price": 39240,
           "unit": "toman",
           "change_percent": null,
           "change_percent_abs": null,
@@ -585,10 +453,10 @@
           "bubble_percent": null
         },
         {
-          "tag": "gold:25,012,700",
-          "symbol": "25,012,700",
-          "name": "۲۵,۰۱۲,۷۰۰",
-          "price": 41550,
+          "tag": "gold:24,996,540",
+          "symbol": "24,996,540",
+          "name": "۲۴,۹۹۶,۵۴۰",
+          "price": 6930,
           "unit": "toman",
           "change_percent": null,
           "change_percent_abs": null,
@@ -597,57 +465,9 @@
           "bubble_percent": null
         },
         {
-          "tag": "gold:25,054,250",
-          "symbol": "25,054,250",
-          "name": "۲۵,۰۵۴,۲۵۰",
-          "price": 25390,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,028,860",
-          "symbol": "25,028,860",
-          "name": "۲۵,۰۲۸,۸۶۰",
-          "price": 23090,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,005,770",
-          "symbol": "25,005,770",
-          "name": "۲۵,۰۰۵,۷۷۰",
-          "price": 11540,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,017,310",
-          "symbol": "25,017,310",
-          "name": "۲۵,۰۱۷,۳۱۰",
-          "price": 11540,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,031,160",
-          "symbol": "25,031,160",
-          "name": "۲۵,۰۳۱,۱۶۰",
+          "tag": "gold:24,989,610",
+          "symbol": "24,989,610",
+          "name": "۲۴,۹۸۹,۶۱۰",
           "price": 11540,
           "unit": "toman",
           "change_percent": null,
@@ -660,7 +480,7 @@
           "tag": "gold:25,001,150",
           "symbol": "25,001,150",
           "name": "۲۵,۰۰۱,۱۵۰",
-          "price": 34620,
+          "price": 23080,
           "unit": "toman",
           "change_percent": null,
           "change_percent_abs": null,
@@ -669,69 +489,9 @@
           "bubble_percent": null
         },
         {
-          "tag": "gold:24,966,530",
-          "symbol": "24,966,530",
-          "name": "۲۴,۹۶۶,۵۳۰",
-          "price": 69250,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,081,950",
-          "symbol": "25,081,950",
-          "name": "۲۵,۰۸۱,۹۵۰",
-          "price": 53100,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,135,050",
-          "symbol": "25,135,050",
-          "name": "۲۵,۱۳۵,۰۵۰",
-          "price": 4610,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,146,590",
-          "symbol": "25,146,590",
-          "name": "۲۵,۱۴۶,۵۹۰",
-          "price": 18470,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,121,200",
-          "symbol": "25,121,200",
-          "name": "۲۵,۱۲۱,۲۰۰",
-          "price": 6920,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,130,430",
-          "symbol": "25,130,430",
-          "name": "۲۵,۱۳۰,۴۳۰",
+          "tag": "gold:24,978,070",
+          "symbol": "24,978,070",
+          "name": "۲۴,۹۷۸,۰۷۰",
           "price": 23090,
           "unit": "toman",
           "change_percent": null,
@@ -741,10 +501,10 @@
           "bubble_percent": null
         },
         {
-          "tag": "gold:25,153,520",
-          "symbol": "25,153,520",
-          "name": "۲۵,۱۵۳,۵۲۰",
-          "price": 20770,
+          "tag": "gold:24,954,980",
+          "symbol": "24,954,980",
+          "name": "۲۴,۹۵۴,۹۸۰",
+          "price": 4620,
           "unit": "toman",
           "change_percent": null,
           "change_percent_abs": null,
@@ -753,34 +513,10 @@
           "bubble_percent": null
         },
         {
-          "tag": "gold:25,174,290",
-          "symbol": "25,174,290",
-          "name": "۲۵,۱۷۴,۲۹۰",
-          "price": 17310,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,156,980",
-          "symbol": "25,156,980",
-          "name": "۲۵,۱۵۶,۹۸۰",
-          "price": 8080,
-          "unit": "toman",
-          "change_percent": null,
-          "change_percent_abs": null,
-          "real_price": null,
-          "bubble": null,
-          "bubble_percent": null
-        },
-        {
-          "tag": "gold:25,148,900",
-          "symbol": "25,148,900",
-          "name": "۲۵,۱۴۸,۹۰۰",
-          "price": 2310,
+          "tag": "gold:24,959,600",
+          "symbol": "24,959,600",
+          "name": "۲۴,۹۵۹,۶۰۰",
+          "price": 41550,
           "unit": "toman",
           "change_percent": null,
           "change_percent_abs": null,
@@ -788,9 +524,7 @@
           "bubble": null,
           "bubble_percent": null
         }
-      ],
-      "stale": true,
-      "error": "فقط 0 ردیف پیدا شد (حداقل 4) ؛ ساختار صفحه احتمالاً عوض شده"
+      ]
     },
     "crypto": {
       "title": "ارز دیجیتال",
