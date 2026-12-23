@@ -5,8 +5,8 @@
     "url": "https://alanchand.com"
   },
   "unit": "تومان (مگر آنکه در آیتم unit=usd باشد)",
-  "updated_at_utc": "2026-12-22T23:25:23+00:00",
-  "updated_at_tehran": "2026-12-23T02:55:23+03:30",
+  "updated_at_utc": "2026-12-23T03:28:22+00:00",
+  "updated_at_tehran": "2026-12-23T06:58:22+03:30",
   "categories": {
     "currency": {
       "title": "ارز",
@@ -24,23 +24,23 @@
           "per_usd": null
         },
         {
-          "tag": "currency:311,300",
-          "symbol": "311,300",
-          "name": "۳۱۱,۳۰۰",
+          "tag": "currency:311,000",
+          "symbol": "311,000",
+          "name": "۳۱۱,۰۰۰",
           "quantity": 1,
-          "buy": 308200,
-          "sell": 0.03,
-          "price": 154100.015,
-          "per_usd": 0.934
+          "buy": 307900,
+          "sell": 0.13,
+          "price": 153950.065,
+          "per_usd": 0.936
         },
         {
-          "tag": "currency:79,200",
-          "symbol": "79,200",
-          "name": "۷۹,۲۰۰",
+          "tag": "currency:79,210",
+          "symbol": "79,210",
+          "name": "۷۹,۲۱۰",
           "quantity": 1,
-          "buy": 78410,
-          "sell": 0,
-          "price": 39205,
+          "buy": 78420,
+          "sell": 0.01,
+          "price": 39210.005,
           "per_usd": 3.67
         },
         {
@@ -54,44 +54,44 @@
           "per_usd": 51.5
         },
         {
-          "tag": "currency:368,600",
-          "symbol": "368,600",
-          "name": "۳۶۸,۶۰۰",
+          "tag": "currency:368,000",
+          "symbol": "368,000",
+          "name": "۳۶۸,۰۰۰",
           "quantity": 1,
-          "buy": 363100,
-          "sell": 0.03,
-          "price": 181550.015,
-          "per_usd": 0.781
+          "buy": 362500,
+          "sell": 0.14,
+          "price": 181250.07,
+          "per_usd": 0.783
         },
         {
-          "tag": "currency:43,460",
-          "symbol": "43,460",
-          "name": "۴۳,۴۶۰",
+          "tag": "currency:43,480",
+          "symbol": "43,480",
+          "name": "۴۳,۴۸۰",
           "quantity": 1,
-          "buy": 42600,
-          "sell": 0.05,
-          "price": 21300.025,
+          "buy": 42620,
+          "sell": 0,
+          "price": 21310,
           "per_usd": 6.71
         },
         {
-          "tag": "currency:202,800",
-          "symbol": "202,800",
-          "name": "۲۰۲,۸۰۰",
+          "tag": "currency:202,700",
+          "symbol": "202,700",
+          "name": "۲۰۲,۷۰۰",
           "quantity": 1,
-          "buy": 199800,
-          "sell": 0.05,
-          "price": 99900.025,
+          "buy": 199700,
+          "sell": 0,
+          "price": 99850,
           "per_usd": 1.435
         },
         {
-          "tag": "currency:189,200",
-          "symbol": "189,200",
-          "name": "۱۸۹,۲۰۰",
+          "tag": "currency:189,000",
+          "symbol": "189,000",
+          "name": "۱۸۹,۰۰۰",
           "quantity": 1,
-          "buy": 186400,
+          "buy": 186200,
           "sell": 0.05,
-          "price": 93200.025,
-          "per_usd": 1.537
+          "price": 93100.025,
+          "per_usd": 1.539
         },
         {
           "tag": "currency:3,520",
@@ -114,24 +114,24 @@
           "per_usd": 16.83
         },
         {
-          "tag": "currency:69,680",
-          "symbol": "69,680",
-          "name": "۶۹,۶۸۰",
+          "tag": "currency:69,720",
+          "symbol": "69,720",
+          "name": "۶۹,۷۲۰",
           "quantity": 1,
-          "buy": 67580,
-          "sell": 0.03,
-          "price": 33790.015,
-          "per_usd": 4.18
+          "buy": 67620,
+          "sell": 0.09,
+          "price": 33810.045,
+          "per_usd": 4.17
         },
         {
-          "tag": "currency:112,600",
-          "symbol": "112,600",
-          "name": "۱۱۲,۶۰۰",
+          "tag": "currency:112,500",
+          "symbol": "112,500",
+          "name": "۱۱۲,۵۰۰",
           "quantity": 1,
           "buy": 110300,
-          "sell": 0,
-          "price": 55150,
-          "per_usd": 2.58
+          "sell": 0.09,
+          "price": 55150.045,
+          "per_usd": 2.59
         },
         {
           "tag": "currency:171,100",
@@ -144,13 +144,13 @@
           "per_usd": 1.7
         },
         {
-          "tag": "currency:81,320",
-          "symbol": "81,320",
-          "name": "۸۱,۳۲۰",
+          "tag": "currency:81,340",
+          "symbol": "81,340",
+          "name": "۸۱,۳۴۰",
           "quantity": 1,
-          "buy": 79700,
-          "sell": 0,
-          "price": 39850,
+          "buy": 79720,
+          "sell": 0.02,
+          "price": 39860.01,
           "per_usd": 3.58
         },
         {
@@ -174,14 +174,14 @@
           "per_usd": 0.385
         },
         {
-          "tag": "currency:3,140",
-          "symbol": "3,140",
-          "name": "۳,۱۴۰",
+          "tag": "currency:3,130",
+          "symbol": "3,130",
+          "name": "۳,۱۳۰",
           "quantity": 1,
-          "buy": 3080,
-          "sell": 0,
-          "price": 1540,
-          "per_usd": 92.7
+          "buy": 3070,
+          "sell": 0.32,
+          "price": 1535.16,
+          "per_usd": 92.8
         },
         {
           "tag": "currency:1,054",
@@ -201,7 +201,7 @@
           "buy": 176400,
           "sell": 0.06,
           "price": 88200.03,
-          "per_usd": 1.616
+          "per_usd": 1.617
         },
         {
           "tag": "currency:77,560",
@@ -224,84 +224,84 @@
           "per_usd": 67.5
         },
         {
-          "tag": "currency:27,680",
-          "symbol": "27,680",
-          "name": "۲۷,۶۸۰",
+          "tag": "currency:27,620",
+          "symbol": "27,620",
+          "name": "۲۷,۶۲۰",
           "quantity": 1,
-          "buy": 27120,
-          "sell": 0,
-          "price": 13560,
-          "per_usd": 10.51
+          "buy": 27060,
+          "sell": 0.22,
+          "price": 13530.11,
+          "per_usd": 10.53
         },
         {
-          "tag": "currency:336,400",
-          "symbol": "336,400",
-          "name": "۳۳۶,۴۰۰",
+          "tag": "currency:336,200",
+          "symbol": "336,200",
+          "name": "۳۳۶,۲۰۰",
           "quantity": 1,
-          "buy": 329700,
+          "buy": 329500,
           "sell": 0.03,
-          "price": 164850.015,
+          "price": 164750.015,
           "per_usd": 0.865
         },
         {
-          "tag": "currency:79,760",
-          "symbol": "79,760",
-          "name": "۷۹,۷۶۰",
+          "tag": "currency:79,720",
+          "symbol": "79,720",
+          "name": "۷۹,۷۲۰",
           "quantity": 1,
-          "buy": 78160,
-          "sell": 0,
-          "price": 39080,
+          "buy": 78120,
+          "sell": 0.05,
+          "price": 39060.025,
           "per_usd": 3.65
         },
         {
-          "tag": "currency:21,760",
-          "symbol": "21,760",
-          "name": "۲۱,۷۶۰",
+          "tag": "currency:21,740",
+          "symbol": "21,740",
+          "name": "۲۱,۷۴۰",
           "quantity": 1,
-          "buy": 21320,
+          "buy": 21310,
           "sell": 0.05,
-          "price": 10660.025,
-          "per_usd": 13.37
+          "price": 10655.025,
+          "per_usd": 13.38
         },
         {
-          "tag": "currency:29,320",
-          "symbol": "29,320",
-          "name": "۲۹,۳۲۰",
+          "tag": "currency:29,260",
+          "symbol": "29,260",
+          "name": "۲۹,۲۶۰",
           "quantity": 1,
-          "buy": 28440,
-          "sell": 0.07,
-          "price": 14220.035,
-          "per_usd": 9.92
+          "buy": 28380,
+          "sell": 0.14,
+          "price": 14190.07,
+          "per_usd": 9.94
         },
         {
-          "tag": "currency:156,760",
-          "symbol": "156,760",
-          "name": "۱۵۶,۷۶۰",
+          "tag": "currency:156,440",
+          "symbol": "156,440",
+          "name": "۱۵۶,۴۴۰",
           "quantity": 1,
-          "buy": 152060,
-          "sell": 0.08,
-          "price": 76030.04,
-          "per_usd": 1.856
+          "buy": 151740,
+          "sell": 0.13,
+          "price": 75870.065,
+          "per_usd": 1.859
         },
         {
-          "tag": "currency:223,620",
-          "symbol": "223,620",
-          "name": "۲۲۳,۶۲۰",
+          "tag": "currency:223,560",
+          "symbol": "223,560",
+          "name": "۲۲۳,۵۶۰",
           "quantity": 1,
-          "buy": 216920,
-          "sell": 0.01,
-          "price": 108460.005,
+          "buy": 216860,
+          "sell": 0.04,
+          "price": 108430.02,
           "per_usd": 1.301
         },
         {
-          "tag": "currency:37,140",
-          "symbol": "37,140",
-          "name": "۳۷,۱۴۰",
+          "tag": "currency:37,120",
+          "symbol": "37,120",
+          "name": "۳۷,۱۲۰",
           "quantity": 1,
-          "buy": 36020,
-          "sell": 0,
-          "price": 18010,
-          "per_usd": 7.83
+          "buy": 36000,
+          "sell": 0.05,
+          "price": 18000.025,
+          "per_usd": 7.84
         },
         {
           "tag": "currency:938,260",
@@ -314,34 +314,34 @@
           "per_usd": 0.31
         },
         {
-          "tag": "currency:41,660",
-          "symbol": "41,660",
-          "name": "۴۱,۶۶۰",
+          "tag": "currency:41,600",
+          "symbol": "41,600",
+          "name": "۴۱,۶۰۰",
           "quantity": 1,
-          "buy": 40420,
-          "sell": 0,
-          "price": 20210,
-          "per_usd": 6.98
+          "buy": 40360,
+          "sell": 0.14,
+          "price": 20180.07,
+          "per_usd": 6.99
         },
         {
-          "tag": "currency:771,660",
-          "symbol": "771,660",
-          "name": "۷۷۱,۶۶۰",
+          "tag": "currency:771,480",
+          "symbol": "771,480",
+          "name": "۷۷۱,۴۸۰",
           "quantity": 1,
-          "buy": 748520,
-          "sell": 0,
-          "price": 374260,
+          "buy": 748340,
+          "sell": 0.02,
+          "price": 374170.01,
           "per_usd": 0.377
         },
         {
-          "tag": "currency:31,380",
-          "symbol": "31,380",
-          "name": "۳۱,۳۸۰",
+          "tag": "currency:31,360",
+          "symbol": "31,360",
+          "name": "۳۱,۳۶۰",
           "quantity": 1,
-          "buy": 30440,
-          "sell": 0,
-          "price": 15220,
-          "per_usd": 9.27
+          "buy": 30420,
+          "sell": 0.06,
+          "price": 15210.03,
+          "per_usd": 9.28
         },
         {
           "tag": "currency:16,160",
