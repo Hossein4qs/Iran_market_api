@@ -5,13 +5,13 @@
     "url": "https://www.rialnerkh.com"
   },
   "unit": "تومان (مگر آنکه در آیتم unit=usd باشد)",
-  "updated_at_utc": "2026-12-27T23:26:03+00:00",
-  "updated_at_tehran": "2026-12-28T02:56:03+03:30",
+  "updated_at_utc": "2026-12-28T03:03:40+00:00",
+  "updated_at_tehran": "2026-12-28T06:33:40+03:30",
   "categories": {
     "currency": {
       "title": "ارز و حواله",
       "url": "https://www.rialnerkh.com/?lang=fa",
-      "site_updated": "2026-12-27 23:25:11",
+      "site_updated": "2026-12-28 03:03:09",
       "items": [
         {
           "tag": "currency:usd",
@@ -425,7 +425,7 @@
     "gold": {
       "title": "طلا و سکه",
       "url": "https://www.rialnerkh.com/?lang=fa",
-      "site_updated": "2026-12-27 23:25:11",
+      "site_updated": "2026-12-28 03:03:09",
       "items": [
         {
           "tag": "gold:xau_toman",
@@ -531,7 +531,7 @@
     "crypto": {
       "title": "ارز دیجیتال",
       "url": "https://www.rialnerkh.com/?lang=fa",
-      "site_updated": "2026-12-27 23:25:11",
+      "site_updated": "2026-12-28 03:03:09",
       "items": [
         {
           "tag": "crypto:btc",
@@ -601,14 +601,14 @@
           "unit": "toman",
           "change": 0,
           "change_percent": 0.0,
-          "time": "10:30"
+          "time": "18:06"
         }
       ]
     },
     "official": {
       "title": "نرخ‌های رسمی",
       "url": "https://www.rialnerkh.com/?lang=fa",
-      "site_updated": "2026-12-27 23:25:11",
+      "site_updated": "2026-12-28 03:03:09",
       "items": [
         {
           "tag": "official:usd_sell",
