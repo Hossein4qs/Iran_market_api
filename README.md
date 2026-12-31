@@ -10,6 +10,17 @@
 
 🔗 **دمو:** https://hossein4qs.github.io/Iran_market_api/
 
+## اسکرین‌شات
+
+<p align="center">
+  <img src="docs/screenshots/currency.png" alt="جدول قیمت ارز" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/chart.png" alt="نمودار تاریخچه‌ی دلار" width="68%">
+  <img src="docs/screenshots/mobile.png" alt="نمای موبایل در حالت تیره" width="28%">
+</p>
+
 ## چرا ساختمش؟
 
 وب‌سرویس‌های رسمی قیمت یا پولین یا محدودیت دارن (مثلاً نسخه‌ی رایگان الان‌چند فقط ساعتی یه درخواست می‌ده). من فقط یه JSON ساده می‌خواستم که بشه تو پروژه‌های کوچیک، ربات تلگرام یا یه اپ شخصی ازش استفاده کرد.

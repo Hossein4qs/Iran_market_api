@@ -53,7 +53,9 @@ def rows(soup):
             if len(cells) <= max(index.values()):
                 continue
             img = cells[0].find("img", src=re.compile(r"/images/icon/"))
-            code = re.search(r"/icon/([A-Za-z0-9_]+)\.", img["src"]) if img else None
+            # جدول کامودیتی آیکون ندارد؛ کد را از متن کنار اسم می‌خوانیم («انس نقره XAGUSD»)
+            code = (re.search(r"/icon/([A-Za-z0-9_]+)\.", img["src"]) if img
+                    else re.search(r"\s([A-Z][A-Z0-9_]+)$", cell_text(cells[0])))
             link = cells[0].find("a", href=re.compile(r"/price/"))
             price = cell_text(cells[index["price"]])
             value = to_number(price)
