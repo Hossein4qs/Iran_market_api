@@ -4,13 +4,11 @@
 
 # Iran Market API
 
-قیمت دلار، طلا، سکه و کریپتو به‌صورت JSON، رایگان و بدون نیاز به توکن یا ثبت‌نام.
+قیمت ارز، طلا، سکه و رمزارز بازار ایران، به شکل JSON. رایگان، بدون توکن و بدون ثبت‌نام.
 
-یه اسکریپت پایتونی هر ۱۵ دقیقه قیمت‌ها رو از [الان‌چند](https://alanchand.com) ، [ریال نرخ](https://rialnerkh.com) و [بها۲۴](https://baha24.com) می‌خونه و توی همین ریپو ذخیره می‌کنه. تو هم می‌تونی مستقیم از GitHub بخونیش. سرور و دیتابیسی در کار نیست؛ همه‌چیز با GitHub Actions و GitHub Pages می‌چرخه.
+سرور و دیتابیسی هم در کار نیست: GitHub Actions قیمت‌ها رو از سه سایت می‌خونه و توی همین ریپو ذخیره می‌کنه، تو هم مستقیم از GitHub می‌خونیشون.
 
-🔗 **دمو:** https://hossein4qs.github.io/Iran_market_api/
-
-## اسکرین‌شات
+🔗 **[دموی آنلاین](https://hossein4qs.github.io/Iran_market_api/)**
 
 <p align="center">
   <img src="docs/screenshots/currency.png" alt="جدول قیمت ارز" width="100%">
@@ -21,35 +19,49 @@
   <img src="docs/screenshots/mobile.png" alt="نمای موبایل در حالت تیره" width="28%">
 </p>
 
-## چرا ساختمش؟
+## شروع سریع
 
-وب‌سرویس‌های رسمی قیمت یا پولین یا محدودیت دارن (مثلاً نسخه‌ی رایگان الان‌چند فقط ساعتی یه درخواست می‌ده). من فقط یه JSON ساده می‌خواستم که بشه تو پروژه‌های کوچیک، ربات تلگرام یا یه اپ شخصی ازش استفاده کرد.
+هر منبع یه فایل جدا داره:
 
-## استفاده
+| منبع | آدرس JSON |
+|---|---|
+| [الان‌چند](https://alanchand.com) | `https://raw.githubusercontent.com/Hossein4qs/Iran_market_api/main/data/alanchand.json` |
+| [ریال نرخ](https://rialnerkh.com) | `https://raw.githubusercontent.com/Hossein4qs/Iran_market_api/main/data/rialnerkh.json` |
+| [بها۲۴](https://baha24.com) | `https://raw.githubusercontent.com/Hossein4qs/Iran_market_api/main/data/baha24.json` |
 
-برای هر منبع یه فایل جدا داریم:
-
-```
-https://raw.githubusercontent.com/Hossein4qs/Iran_market_api/main/data/alanchand.json
-https://raw.githubusercontent.com/Hossein4qs/Iran_market_api/main/data/rialnerkh.json
-https://raw.githubusercontent.com/Hossein4qs/Iran_market_api/main/data/baha24.json
-```
-
-مثلاً قیمت دلار با جاوااسکریپت:
+قیمت دلار با جاوااسکریپت:
 
 ```js
 const url = "https://raw.githubusercontent.com/Hossein4qs/Iran_market_api/main/data/alanchand.json";
 const data = await (await fetch(url)).json();
 
 const usd = data.categories.currency.items.find(i => i.tag === "currency:usd");
-console.log(usd.price); // قیمت به تومان
+console.log(usd.price); // تومان
 ```
 
-یادتون باشه `raw.githubusercontent.com` خودش چند دقیقه کش می‌کنه، پس ممکنه آخرین آپدیت با کمی تأخیر برسه.
+و با پایتون:
 
-## خروجی چه شکلیه؟
+```python
+import requests
 
-هر فایل یه منبع داره و قیمت‌ها توی چهار دسته‌ان: `currency` (ارز)، `gold` (طلا و سکه)، `crypto` و `official` (نرخ رسمی، فقط ریال نرخ).
+url = "https://raw.githubusercontent.com/Hossein4qs/Iran_market_api/main/data/alanchand.json"
+data = requests.get(url, timeout=30).json()
+
+usd = next(i for i in data["categories"]["currency"]["items"] if i["tag"] == "currency:usd")
+print(usd["price"])
+```
+
+## هر منبع چی داره؟
+
+| دسته | الان‌چند | ریال نرخ | بها۲۴ |
+|---|---|---|---|
+| `currency` (ارز) | خرید و فروش | یک قیمت | یک قیمت |
+| `gold` (طلا، سکه، انس) | با حباب و قیمت واقعی | با حباب | ✓ |
+| `crypto` (رمزارز) | تومان و دلار | فقط تومان | تومان و دلار |
+| `official` (نرخ رسمی) | — | ✓ | — |
+| `commodity` (نفت برنت) | — | — | ✓ |
+
+## شکل خروجی
 
 ```json
 {
@@ -60,73 +72,98 @@ console.log(usd.price); // قیمت به تومان
     "currency": {
       "title": "ارز",
       "items": [
-        { "tag": "currency:usd", "name": "دلار آمریکا", "buy": 0, "sell": 0, "price": 0 }
+        {
+          "tag": "currency:usd",
+          "symbol": "usd",
+          "name": "دلار آمریکا",
+          "price": 297900,
+          "buy": 296400,
+          "sell": 299400,
+          "change_percent": 1.11
+        }
       ]
     }
   }
 }
 ```
 
-چند نکته که خوبه بدونید:
+### چیزهایی که خوبه بدونی
 
-- **همه‌ی قیمت‌ها تومانن**، مگه اینکه `unit: "usd"` داشته باشن (مثل انس طلا).
-- **`price` همیشه قیمت اصلیه.** اگه منبع خرید و فروش جدا بده، `price` میانگینشونه.
-- **هر آیتم یه `tag` داره** مثل `currency:usd` یا `gold:sekkeh` یا `crypto:btc`. این تگ توی همه‌ی منابع یکسانه، پس برای مقایسه‌ی دو منبع فقط کافیه آیتم‌ها رو با `tag` بهم وصل کنی.
-- ارزهایی که منبع «صدتایی» می‌ده (مثل صد ین) بر ۱۰۰ تقسیم می‌شن؛ `quantity` همیشه ۱ه.
-- `change_percent` فقط وقتی پر می‌شه که جهت تغییر (بالا یا پایین) از صفحه معلوم باشه، وگرنه `null` می‌مونه و عدد خام توی `change_percent_abs` هست.
-- اگه یه دسته توی اجرای آخر خونده نشه، داده‌ی قبلیش می‌مونه و `"stale": true` و یه فیلد `error` می‌گیره.
-- اگه حتی یه دسته خراب بشه، داده‌های سالم ذخیره می‌شن ولی workflow قرمز می‌شه.
-- اگه همه‌ی دسته‌های یه منبع خراب بشن، فایل اون منبع دست نمی‌خوره.
+- **`tag` بین منابع یکسانه** (`currency:usd`، `gold:18ayar`، `crypto:btc`). برای مقایسه‌ی دو منبع همین کافیه.
+- **قیمت‌ها تومانن**، مگه اینکه آیتم `"unit": "usd"` داشته باشه (مثل انس طلا و نفت).
+- **`price` قیمت اصلیه.** توی الان‌چند میانگین خرید و فروشه.
+- **ارزهای «صدتایی»** (مثل ین) به قیمت یک واحد تبدیل می‌شن.
+- **رمزارزها:** قیمت دلاری توی `price_usd` و تغییرشون توی `change_percent_toman` یا `change_percent_usd` میاد. بها۲۴ قیمت‌ها رو به تتر می‌ده و قیمت تومانی از ضرب در قیمت تتر حساب می‌شه.
+- **`"stale": true`** یعنی اون دسته توی اجرای آخر خونده نشده و داده‌ی قبلی رو می‌بینی.
+- **داده‌ی پرت:** هر چی منبع نشون بده ذخیره می‌شه و گاهی خود سایت عدد اشتباه می‌ده. برای کار حساس، دو منبع رو با هم مقایسه کن.
 
-### فرق دو منبع
+## تاریخچه‌ی قیمت
 
-| | الان چند | ریال نرخ |
-|---|---|---|
-| ارز | `buy`، `sell` و `price` | فقط `price` |
-| طلا | `price`، `change_percent`، `bubble_percent` | `price`، `change`، `change_percent`، `bubble` |
-| کریپتو | `price` (تومان) و `price_usd` | فقط `price` (تومان) |
-| نرخ رسمی | ندارد | دسته‌ی `official` |
+هر قلم یه فایل CSV با ستون‌های `ts` (ثانیه‌ی یونیکس) و `price` داره، با حداکثر حدود یه نقطه در ساعت:
 
-## راه‌اندازی روی ریپوی خودت
+```
+history/<منبع>/<دسته>_<نماد>.csv
+```
 
-1. ریپو رو فورک کن یا کدش رو توی یه ریپوی جدید بریز.
-2. از Settings ← Actions ← General گزینه‌ی **Read and write permissions** رو فعال کن.
-3. از تب Actions، workflow با اسم *Update prices* رو یه بار دستی اجرا کن. از اون به بعد خودش هر ۱۵ دقیقه اجرا می‌شه.
+مثلاً [`history/alanchand/currency_usd.csv`](history/alanchand/currency_usd.csv). نمودارهای دمو از همین فایل‌ها ساخته می‌شن.
 
-## اجرای لوکال
+## هر چند وقت آپدیت می‌شه؟
+
+workflow برای هر ۱۵ دقیقه تنظیم شده، ولی GitHub اجراهای زمان‌بندی‌شده رو عقب می‌ندازه و در عمل معمولاً **روزی چند بار** اجرا می‌شه. قبل از استفاده `updated_at_utc` رو چک کن. خود `raw.githubusercontent.com` هم چند دقیقه کش داره.
+
+## اجرا روی سیستم خودت
 
 ```bash
 pip install -r requirements.txt
 python scraper.py
 ```
 
-خروجی توی پوشه‌ی `data/` ساخته می‌شه.
+خروجی توی `data/` و `history/` ساخته می‌شه.
 
-## افزودن منبع جدید
+## راه‌اندازی روی ریپوی خودت
 
-1. توی `sources/` یه فایل بساز، مثلاً `sources/mysite.py`، شبیه `sources/alanchand.py`. لازمه این‌ها رو داشته باشه: `ID`، `NAME`، `BASE`، `PAGES`، `MIN_ITEMS` و تابع `parse_page(category, html)` که `(items, site_updated)` برمی‌گردونه.
-2. نمادها رو با `currency_symbol()` و `gold_symbol()` از `sources/tags.py` بگیر تا تگ‌ها با بقیه‌ی منابع یکی بشه. اگه ارز یا کالایی اونجا نبود، یه خط به دیکشنری اضافه کن. برای رمزارز، نماد همون تیکره (`BTC` می‌شه `crypto:btc`).
-3. ماژول رو به `SOURCES` توی `sources/__init__.py` و `id` ش رو به `SOURCE_IDS` توی `index.html` اضافه کن.
+1. ریپو رو فورک کن.
+2. از Settings ← Actions ← General گزینه‌ی **Read and write permissions** رو فعال کن.
+3. از تب Actions، workflow با اسم *Update prices* رو فعال کن و یه بار دستی اجراش کن.
+4. اگه صفحه‌ی دمو رو هم می‌خوای، از Settings ← Pages شاخه‌ی `main` رو انتخاب کن.
 
-نیازی نیست `tag` رو خودت بسازی؛ `scraper.py` از روی دسته و نماد می‌سازه. دریافت صفحه، تلاش مجدد، `stale` و ذخیره‌ی HTML خراب برای همه‌ی منابع مشترکه.
+## ساختار پروژه
 
-## وقتی چیزی خراب شد
+| مسیر | کارش |
+|---|---|
+| `scraper.py` | همه‌ی منابع رو اجرا و خروجی رو ذخیره می‌کنه |
+| `sources/` | هر سایت یه پارسر جدا |
+| `data/` | آخرین قیمت‌ها |
+| `history/` | تاریخچه‌ی قیمت‌ها |
+| `index.html` | صفحه‌ی دمو |
+| `history_rialnerkh.py` | وارد کردن تاریخچه‌ی قدیمی از ریال نرخ |
 
-سایت‌ها هر وقت بخوان ظاهرشون رو عوض می‌کنن و اون موقع پارسر می‌ترکه. در این حالت workflow شکست می‌خوره و HTML صفحه‌ی خراب به‌صورت artifact با اسم `debug-html` ذخیره می‌شه تا بتونی ببینی چی عوض شده. پارسر هر منبع توی `sources/` هست (مثلاً `parse_currency`، `parse_gold` و `parse_crypto` توی `sources/alanchand.py`).
+## اضافه کردن منبع جدید
 
-توی الان‌چند نماد هر قلم از لینک خودش خونده می‌شه، پس ارز یا رمزارز جدید خودکار اضافه می‌شه. فقط اگه نماد لینک با نماد پروژه فرق داشت، یه خط به `CURRENCY_SLUGS` یا `GOLD_SLUGS` توی `sources/alanchand.py` اضافه کن.
+1. یه فایل توی `sources/` بساز (نمونه: `sources/baha24.py`) با `ID`، `NAME`، `BASE`، `PAGES`، `MIN_ITEMS` و تابع `parse_page(category, html)` که `(items, site_updated)` برمی‌گردونه.
+2. هر آیتم حداقل `symbol`، `name` و `price` داشته باشه. نمادها رو مثل بقیه‌ی منابع انتخاب کن تا `tag`ها یکی بشن؛ خود `tag` رو `scraper.py` می‌سازه.
+3. ماژول رو به `SOURCES` توی `sources/__init__.py` و `id`ش رو به `SOURCE_IDS` توی `index.html` اضافه کن. اگه دسته‌ی تازه‌ای داری، ستون‌هاش رو هم به `COLS` اضافه کن.
 
-## چند نکته‌ی مهم
+## وقتی چیزی خراب می‌شه
 
-- زمان‌بندی GitHub Actions دقیق نیست و ممکنه چند دقیقه دیر بشه.
-- این پروژه داده‌ها رو از سایت‌های دیگه می‌خونه. قبل از استفاده‌ی عمومی یا تجاری، شرایط استفاده‌ی هر سایت رو چک کن.
-- **بها۲۴** برای دسترسی برنامه‌نویسی API پولی داره. اگه داده‌ش رو عمومی منتشر می‌کنی، بهتره ازشون اجازه بگیری.
-- صفحه‌ی قوانین **ریال نرخ** اسکرپ رو صریحاً ممنوع نکرده، ولی بازنشر بخش قابل‌توجهی از سایت بدون اجازه‌ی کتبی رو مجاز نمی‌دونه. اگه ریپو عمومیه و `data/rialnerkh.json` منتشر می‌شه، بهتره از سایت اجازه بگیری.
-- الان‌چند یه [وب‌سرویس رسمی](https://alanchand.com/media/api) هم داره که با توکن کار می‌کنه. اگه پروژه‌ات جدیه، اون گزینه‌ی مطمئن‌تریه.
-- قیمت‌ها فقط برای اطلاعاته؛ برای معامله‌ی واقعی بهشون تکیه نکن.
+سایت‌ها هر وقت بخوان ظاهرشون رو عوض می‌کنن. در این حالت:
+
+- داده‌های سالم ذخیره می‌شن و دسته‌ی خراب `stale` می‌شه.
+- workflow قرمز می‌شه تا خبردار بشی.
+- HTML صفحه‌ی مشکل‌دار با اسم `debug-html` توی artifactهای همون اجرا می‌مونه.
+
+## شرایط استفاده
+
+داده‌ها مال سایت‌های منبعن و این پروژه فقط اون‌ها رو می‌خونه. قبل از استفاده‌ی عمومی یا تجاری، شرایط هر سایت رو چک کن:
+
+- **الان‌چند** یه [وب‌سرویس رسمی](https://alanchand.com/media/api) با توکن داره.
+- **بها۲۴** هم [API پولی](https://baha24.com/pricing) داره.
+- **ریال نرخ** اسکرپ رو صریحاً ممنوع نکرده، ولی بازنشر بخش قابل‌توجهی از سایت بدون اجازه‌ی کتبی رو مجاز نمی‌دونه.
+
+اگه پروژه‌ات جدیه، سراغ API رسمی برو. قیمت‌ها فقط برای اطلاع‌رسانی‌ان و مبنای معامله نیستن.
 
 ## مشارکت
 
-Issue و PR خوشحالم می‌کنه، مخصوصاً برای منبع‌های جدید یا نمادهای جاافتاده.
+Issue و PR خوشحالم می‌کنه، مخصوصاً برای منبع جدید و نمادهای جاافتاده.
 
 </div>
