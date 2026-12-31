@@ -5,13 +5,13 @@
     "url": "https://www.rialnerkh.com"
   },
   "unit": "تومان (مگر آنکه در آیتم unit=usd باشد)",
-  "updated_at_utc": "2026-12-31T17:25:19+00:00",
-  "updated_at_tehran": "2026-12-31T20:55:19+03:30",
+  "updated_at_utc": "2026-12-31T22:46:10+00:00",
+  "updated_at_tehran": "2027-01-01T02:16:10+03:30",
   "categories": {
     "currency": {
       "title": "ارز و حواله",
       "url": "https://www.rialnerkh.com/?lang=fa",
-      "site_updated": "2026-12-31 17:24:12",
+      "site_updated": "2026-12-31 22:45:24",
       "items": [
         {
           "tag": "currency:usd",
@@ -19,9 +19,9 @@
           "name": "دلار آمریکا",
           "price": 297900,
           "unit": "toman",
-          "change": 2500,
-          "change_percent": 0.85,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -30,9 +30,9 @@
           "name": "یورو",
           "price": 316150,
           "unit": "toman",
-          "change": 1560,
-          "change_percent": 0.5,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -41,9 +41,9 @@
           "name": "پوند انگلیس",
           "price": 379030,
           "unit": "toman",
-          "change": 2210,
-          "change_percent": 0.59,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -52,9 +52,9 @@
           "name": "درهم امارات",
           "price": 81900,
           "unit": "toman",
-          "change": 690,
-          "change_percent": 0.85,
-          "time": "20:50",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "02:10",
           "quantity": 1
         },
         {
@@ -63,9 +63,9 @@
           "name": "لیر ترکیه",
           "price": 5760,
           "unit": "toman",
-          "change": 40,
-          "change_percent": 0.7,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -74,9 +74,9 @@
           "name": "ین ژاپن",
           "price": 1830,
           "unit": "toman",
-          "change": 15,
-          "change_percent": 0.83,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -85,9 +85,9 @@
           "name": "دلار استرالیا",
           "price": 193170,
           "unit": "toman",
-          "change": 1180,
-          "change_percent": 0.61,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -96,9 +96,9 @@
           "name": "دلار نیوزلند",
           "price": 159530,
           "unit": "toman",
-          "change": 900,
-          "change_percent": 0.57,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -107,9 +107,9 @@
           "name": "دلار کانادا",
           "price": 206630,
           "unit": "toman",
-          "change": 1450,
-          "change_percent": 0.71,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -118,9 +118,9 @@
           "name": "دلار سنگاپور",
           "price": 228890,
           "unit": "toman",
-          "change": 1750,
-          "change_percent": 0.77,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -129,9 +129,9 @@
           "name": "فرانک سویس",
           "price": 343070,
           "unit": "toman",
-          "change": 2260,
-          "change_percent": 0.66,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -140,9 +140,9 @@
           "name": "روپیه پاکستان",
           "price": 1080,
           "unit": "toman",
-          "change": 10,
-          "change_percent": 0.93,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -151,9 +151,9 @@
           "name": "منات آذربایجان",
           "price": 175200,
           "unit": "toman",
-          "change": 1460,
-          "change_percent": 0.84,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -162,9 +162,9 @@
           "name": "کرون نروژ",
           "price": 29780,
           "unit": "toman",
-          "change": 200,
-          "change_percent": 0.68,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -173,9 +173,9 @@
           "name": "کرون سوئد",
           "price": 28150,
           "unit": "toman",
-          "change": 150,
-          "change_percent": 0.54,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -184,9 +184,9 @@
           "name": "کرون دانمارک",
           "price": 42270,
           "unit": "toman",
-          "change": 200,
-          "change_percent": 0.48,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -195,9 +195,9 @@
           "name": "دینار کویت",
           "price": 955730,
           "unit": "toman",
-          "change": 7380,
-          "change_percent": 0.78,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -206,9 +206,9 @@
           "name": "ریال عمان",
           "price": 774770,
           "unit": "toman",
-          "change": 6500,
-          "change_percent": 0.85,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -217,9 +217,9 @@
           "name": "روبل روسیه",
           "price": 3575,
           "unit": "toman",
-          "change": -15,
-          "change_percent": -0.42,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -228,9 +228,9 @@
           "name": "رئال برزیل",
           "price": 52300,
           "unit": "toman",
-          "change": 250,
-          "change_percent": 0.48,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -239,9 +239,9 @@
           "name": "بات تایلند",
           "price": 8760,
           "unit": "toman",
-          "change": 70,
-          "change_percent": 0.81,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -250,9 +250,9 @@
           "name": "افغانی",
           "price": 4455,
           "unit": "toman",
-          "change": 45,
-          "change_percent": 1.02,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -261,9 +261,9 @@
           "name": "روپیه هند",
           "price": 3185,
           "unit": "toman",
-          "change": 25,
-          "change_percent": 0.79,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -272,9 +272,9 @@
           "name": "یوان چین",
           "price": 44700,
           "unit": "toman",
-          "change": 410,
-          "change_percent": 0.93,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -283,9 +283,9 @@
           "name": "رینگیت مالزی",
           "price": 71430,
           "unit": "toman",
-          "change": 440,
-          "change_percent": 0.62,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -294,9 +294,9 @@
           "name": "لاری گرجستان",
           "price": 115270,
           "unit": "toman",
-          "change": 1000,
-          "change_percent": 0.88,
-          "time": "20:16",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "20:59",
           "quantity": 1
         },
         {
@@ -305,9 +305,9 @@
           "name": "دلار آمریکا شرکت",
           "price": 302400,
           "unit": "toman",
-          "change": 2550,
-          "change_percent": 0.85,
-          "time": "20:50",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "02:10",
           "quantity": 1
         },
         {
@@ -316,9 +316,9 @@
           "name": "دلار آمریکا شخص",
           "price": 305250,
           "unit": "toman",
-          "change": 2570,
-          "change_percent": 0.85,
-          "time": "20:50",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "02:10",
           "quantity": 1
         },
         {
@@ -327,31 +327,31 @@
           "name": "درهم امارات",
           "price": 81890,
           "unit": "toman",
-          "change": 690,
-          "change_percent": 0.85,
-          "time": "20:50",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "02:10",
           "quantity": 1
         },
         {
           "tag": "currency:eur_hawala",
           "symbol": "eur_hawala",
           "name": "حواله یورو",
-          "price": 320730,
+          "price": 320520,
           "unit": "toman",
-          "change": 1130,
-          "change_percent": 0.35,
-          "time": "20:50",
+          "change": 10,
+          "change_percent": 0.0,
+          "time": "02:10",
           "quantity": 1
         },
         {
           "tag": "currency:gbp_hawala",
           "symbol": "gbp_hawala",
           "name": "حواله پوند",
-          "price": 381320,
+          "price": 380990,
           "unit": "toman",
-          "change": 2460,
-          "change_percent": 0.65,
-          "time": "20:50",
+          "change": -120,
+          "change_percent": -0.03,
+          "time": "02:10",
           "quantity": 1
         },
         {
@@ -362,29 +362,29 @@
           "unit": "toman",
           "change": 0,
           "change_percent": 0.0,
-          "time": "20:50",
+          "time": "02:10",
           "quantity": 1
         },
         {
           "tag": "currency:aud_hawala",
           "symbol": "aud_hawala",
           "name": "حواله دلار استرالیا",
-          "price": 194870,
+          "price": 194630,
           "unit": "toman",
-          "change": 1940,
-          "change_percent": 1.01,
-          "time": "20:50",
+          "change": -110,
+          "change_percent": -0.06,
+          "time": "02:10",
           "quantity": 1
         },
         {
           "tag": "currency:myr_hawala",
           "symbol": "myr_hawala",
           "name": "حواله رینگیت",
-          "price": 71980,
+          "price": 71990,
           "unit": "toman",
-          "change": 490,
-          "change_percent": 0.69,
-          "time": "20:50",
+          "change": 10,
+          "change_percent": 0.01,
+          "time": "02:10",
           "quantity": 1
         },
         {
@@ -393,9 +393,9 @@
           "name": "حواله یوان",
           "price": 46010,
           "unit": "toman",
-          "change": 360,
-          "change_percent": 0.79,
-          "time": "20:50",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "02:10",
           "quantity": 1
         },
         {
@@ -404,9 +404,9 @@
           "name": "حواله لیر",
           "price": 5920,
           "unit": "toman",
-          "change": 40,
-          "change_percent": 0.68,
-          "time": "20:50",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "02:10",
           "quantity": 1
         },
         {
@@ -415,9 +415,9 @@
           "name": "حواله ین",
           "price": 1880,
           "unit": "toman",
-          "change": 10,
-          "change_percent": 0.53,
-          "time": "20:50",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "02:10",
           "quantity": 1
         }
       ]
@@ -425,7 +425,7 @@
     "gold": {
       "title": "طلا و سکه",
       "url": "https://www.rialnerkh.com/?lang=fa",
-      "site_updated": "2026-12-31 17:24:12",
+      "site_updated": "2026-12-31 22:45:24",
       "items": [
         {
           "tag": "gold:xau_toman",
@@ -433,32 +433,32 @@
           "name": "اونس طلا",
           "price": 1059275330,
           "unit": "toman",
-          "change": 18504330,
-          "change_percent": 1.78,
-          "time": "20:16",
+          "change": -6798550,
+          "change_percent": -0.64,
+          "time": "20:59",
           "bubble": null
         },
         {
           "tag": "gold:usd_xau",
           "symbol": "usd_xau",
           "name": "اونس طلا به دلار",
-          "price": 3573,
+          "price": 3577,
           "unit": "usd",
-          "change": 50,
-          "change_percent": 1.42,
-          "time": "20:50",
+          "change": -1,
+          "change_percent": -0.03,
+          "time": "02:10",
           "bubble": null
         },
         {
           "tag": "gold:18ayar",
           "symbol": "18ayar",
           "name": "یک گرم طلا 18 عیار",
-          "price": 25342810,
+          "price": 25335890,
           "unit": "toman",
-          "change": -39250,
-          "change_percent": -0.15,
-          "time": "13:50",
-          "bubble": 326570
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "19:10",
+          "bubble": 360860
         },
         {
           "tag": "gold:sekkeh",
@@ -466,10 +466,10 @@
           "name": "سکه طرح امامی",
           "price": 257000000,
           "unit": "toman",
-          "change": 2000,
+          "change": 0,
           "change_percent": 0.0,
-          "time": "13:50",
-          "bubble": 6447110
+          "time": "19:10",
+          "bubble": 6180000
         },
         {
           "tag": "gold:sekkeh_bahar",
@@ -479,8 +479,8 @@
           "unit": "toman",
           "change": 0,
           "change_percent": 0.0,
-          "time": "13:50",
-          "bubble": 1522890
+          "time": "19:10",
+          "bubble": 1790000
         },
         {
           "tag": "gold:nim",
@@ -490,8 +490,8 @@
           "unit": "toman",
           "change": 0,
           "change_percent": 0.0,
-          "time": "13:50",
-          "bubble": 7723960
+          "time": "19:10",
+          "bubble": 7590420
         },
         {
           "tag": "gold:rob",
@@ -499,20 +499,20 @@
           "name": "سکه ربع",
           "price": 73000000,
           "unit": "toman",
-          "change": -500,
-          "change_percent": -0.0,
-          "time": "13:50",
-          "bubble": 10346980
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "19:10",
+          "bubble": 10280210
         },
         {
           "tag": "gold:abshodeh",
           "symbol": "abshodeh",
           "name": "مثقال طلای آبشده",
-          "price": 109780000,
+          "price": 109750000,
           "unit": "toman",
-          "change": -170,
-          "change_percent": -0.0,
-          "time": "13:50",
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "19:10",
           "bubble": null
         },
         {
@@ -523,92 +523,92 @@
           "unit": "toman",
           "change": 0,
           "change_percent": 0.0,
-          "time": "13:50",
-          "bubble": 6166740
+          "time": "19:10",
+          "bubble": 6133900
         }
       ]
     },
     "crypto": {
       "title": "ارز دیجیتال",
       "url": "https://www.rialnerkh.com/?lang=fa",
-      "site_updated": "2026-12-31 17:24:12",
+      "site_updated": "2026-12-31 22:45:24",
       "items": [
         {
           "tag": "crypto:btc",
           "symbol": "btc",
           "name": "بیت کوین",
-          "price": 14942469750,
+          "price": 14924632720,
           "unit": "toman",
-          "change": 396575990,
-          "change_percent": 2.73,
-          "time": "20:50"
+          "change": 89673650,
+          "change_percent": 0.6,
+          "time": "02:10"
         },
         {
           "tag": "crypto:eth",
           "symbol": "eth",
           "name": "اتریوم",
-          "price": 481197210,
+          "price": 483592850,
           "unit": "toman",
-          "change": 11270260,
-          "change_percent": 2.4,
-          "time": "20:50"
+          "change": 5564190,
+          "change_percent": 1.16,
+          "time": "02:10"
         },
         {
           "tag": "crypto:xrp",
           "symbol": "xrp",
           "name": "ریپل",
-          "price": 223650,
+          "price": 223980,
           "unit": "toman",
-          "change": 270,
-          "change_percent": 0.12,
-          "time": "20:50"
+          "change": 820,
+          "change_percent": 0.37,
+          "time": "02:10"
         },
         {
           "tag": "crypto:bch",
           "symbol": "bch",
           "name": "بیت کوین کش",
-          "price": 55370250,
+          "price": 55637040,
           "unit": "toman",
-          "change": 1065050,
-          "change_percent": 1.96,
-          "time": "20:50"
+          "change": 241200,
+          "change_percent": 0.44,
+          "time": "02:10"
         },
         {
           "tag": "crypto:eos",
           "symbol": "eos",
           "name": "ای او اس",
-          "price": 16600,
+          "price": 16590,
           "unit": "toman",
-          "change": 180,
-          "change_percent": 1.1,
-          "time": "20:50"
+          "change": 140,
+          "change_percent": 0.85,
+          "time": "02:10"
         },
         {
           "tag": "crypto:bnb",
           "symbol": "bnb",
           "name": "بایننس",
-          "price": 140283990,
+          "price": 139738290,
           "unit": "toman",
-          "change": 3321010,
-          "change_percent": 2.42,
-          "time": "20:50"
+          "change": 1060820,
+          "change_percent": 0.76,
+          "time": "02:10"
         },
         {
           "tag": "crypto:usdt",
           "symbol": "usdt",
           "name": "تتر",
-          "price": 303800,
+          "price": 301100,
           "unit": "toman",
-          "change": 3500,
-          "change_percent": 1.17,
-          "time": "12:10"
+          "change": 0,
+          "change_percent": 0.0,
+          "time": "15:33"
         }
       ]
     },
     "official": {
       "title": "نرخ‌های رسمی",
       "url": "https://www.rialnerkh.com/?lang=fa",
-      "site_updated": "2026-12-31 17:24:12",
+      "site_updated": "2026-12-31 22:45:24",
       "items": [
         {
           "tag": "official:usd_sell",

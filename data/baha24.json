@@ -5,8 +5,8 @@
     "url": "https://baha24.com"
   },
   "unit": "تومان (مگر آنکه در آیتم unit=usd باشد)",
-  "updated_at_utc": "2026-12-31T17:25:25+00:00",
-  "updated_at_tehran": "2026-12-31T20:55:25+03:30",
+  "updated_at_utc": "2026-12-31T22:46:17+00:00",
+  "updated_at_tehran": "2027-01-01T02:16:17+03:30",
   "categories": {
     "currency": {
       "title": "ارز",
@@ -19,8 +19,8 @@
           "name": "دلار آمریکا",
           "quantity": 1,
           "price": 297900,
-          "change_percent": 0.85,
-          "change_percent_abs": 0.85,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         },
         {
@@ -29,9 +29,9 @@
           "name": "یورو",
           "quantity": 1,
           "price": 316150,
-          "change_percent": 0.5,
-          "change_percent_abs": 0.5,
-          "updated_at": "2026/12/31, 20:18"
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 22:28"
         },
         {
           "tag": "currency:gbp",
@@ -39,8 +39,8 @@
           "name": "پوند انگلیس",
           "quantity": 1,
           "price": 379030,
-          "change_percent": 0.59,
-          "change_percent_abs": 0.59,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         },
         {
@@ -49,8 +49,8 @@
           "name": "درهم امارات",
           "quantity": 1,
           "price": 81900,
-          "change_percent": 0.85,
-          "change_percent_abs": 0.85,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:31"
         },
         {
@@ -59,8 +59,8 @@
           "name": "یوان چین",
           "quantity": 1,
           "price": 44700,
-          "change_percent": 0.93,
-          "change_percent_abs": 0.93,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         },
         {
@@ -69,8 +69,8 @@
           "name": "لیر ترکیه",
           "quantity": 1,
           "price": 5760,
-          "change_percent": 0.7,
-          "change_percent_abs": 0.7,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 18:18"
         },
         {
@@ -79,8 +79,8 @@
           "name": "روبل روسیه",
           "quantity": 1,
           "price": 3575,
-          "change_percent": -0.42,
-          "change_percent_abs": 0.42,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         },
         {
@@ -89,8 +89,8 @@
           "name": "دلار کانادا",
           "quantity": 1,
           "price": 206630,
-          "change_percent": 0.71,
-          "change_percent_abs": 0.71,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         },
         {
@@ -99,8 +99,8 @@
           "name": "فرانک سوئیس",
           "quantity": 1,
           "price": 343070,
-          "change_percent": 0.66,
-          "change_percent_abs": 0.66,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         },
         {
@@ -109,8 +109,8 @@
           "name": "دلار صرافی ملی",
           "quantity": 1,
           "price": 291000,
-          "change_percent": 0.34,
-          "change_percent_abs": 0.34,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:15"
         },
         {
@@ -119,68 +119,18 @@
           "name": "روپیه هند",
           "quantity": 1,
           "price": 3185,
-          "change_percent": 0.79,
-          "change_percent_abs": 0.79,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 19:58"
         },
         {
-          "tag": "currency:thb",
-          "symbol": "thb",
-          "name": "بات تایلند",
+          "tag": "currency:aud",
+          "symbol": "aud",
+          "name": "دلار استرالیا",
           "quantity": 1,
-          "price": 8760,
-          "change_percent": 0.81,
-          "change_percent_abs": 0.81,
-          "updated_at": "2026/12/31, 20:18"
-        },
-        {
-          "tag": "currency:omr",
-          "symbol": "omr",
-          "name": "ریال عمان",
-          "quantity": 1,
-          "price": 774770,
-          "change_percent": 0.85,
-          "change_percent_abs": 0.85,
-          "updated_at": "2026/12/31, 20:18"
-        },
-        {
-          "tag": "currency:sgd",
-          "symbol": "sgd",
-          "name": "دلار سنگاپور",
-          "quantity": 1,
-          "price": 228890,
-          "change_percent": 0.77,
-          "change_percent_abs": 0.77,
-          "updated_at": "2026/12/31, 20:18"
-        },
-        {
-          "tag": "currency:azn",
-          "symbol": "azn",
-          "name": "منات آذربایجان",
-          "quantity": 1,
-          "price": 175200,
-          "change_percent": 0.84,
-          "change_percent_abs": 0.84,
-          "updated_at": "2026/12/31, 20:18"
-        },
-        {
-          "tag": "currency:dkk",
-          "symbol": "dkk",
-          "name": "کرون دانمارک",
-          "quantity": 1,
-          "price": 42270,
-          "change_percent": 0.48,
-          "change_percent_abs": 0.48,
-          "updated_at": "2026/12/31, 20:18"
-        },
-        {
-          "tag": "currency:jpy",
-          "symbol": "jpy",
-          "name": "ین ژاپن",
-          "quantity": 1,
-          "price": 1830,
-          "change_percent": 0.83,
-          "change_percent_abs": 0.83,
+          "price": 193170,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         },
         {
@@ -189,39 +139,9 @@
           "name": "رینگیت مالزی",
           "quantity": 1,
           "price": 71430,
-          "change_percent": 0.62,
-          "change_percent_abs": 0.62,
-          "updated_at": "2026/12/31, 20:18"
-        },
-        {
-          "tag": "currency:afn",
-          "symbol": "afn",
-          "name": "افغانی",
-          "quantity": 1,
-          "price": 4455,
-          "change_percent": 1.02,
-          "change_percent_abs": 1.02,
-          "updated_at": "2026/12/31, 20:18"
-        },
-        {
-          "tag": "currency:kwd",
-          "symbol": "kwd",
-          "name": "دینار کویت",
-          "quantity": 1,
-          "price": 955730,
-          "change_percent": 0.78,
-          "change_percent_abs": 0.78,
-          "updated_at": "2026/12/31, 20:18"
-        },
-        {
-          "tag": "currency:aud",
-          "symbol": "aud",
-          "name": "دلار استرالیا",
-          "quantity": 1,
-          "price": 193170,
-          "change_percent": 0.61,
-          "change_percent_abs": 0.61,
-          "updated_at": "2026/12/31, 20:18"
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 22:28"
         },
         {
           "tag": "currency:sek",
@@ -229,8 +149,8 @@
           "name": "کرون سوئد",
           "quantity": 1,
           "price": 28150,
-          "change_percent": 0.54,
-          "change_percent_abs": 0.54,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         },
         {
@@ -239,8 +159,88 @@
           "name": "کرون نروژ",
           "quantity": 1,
           "price": 29780,
-          "change_percent": 0.68,
-          "change_percent_abs": 0.68,
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 20:18"
+        },
+        {
+          "tag": "currency:thb",
+          "symbol": "thb",
+          "name": "بات تایلند",
+          "quantity": 1,
+          "price": 8760,
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 22:28"
+        },
+        {
+          "tag": "currency:azn",
+          "symbol": "azn",
+          "name": "منات آذربایجان",
+          "quantity": 1,
+          "price": 175200,
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 20:18"
+        },
+        {
+          "tag": "currency:omr",
+          "symbol": "omr",
+          "name": "ریال عمان",
+          "quantity": 1,
+          "price": 774770,
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 20:18"
+        },
+        {
+          "tag": "currency:dkk",
+          "symbol": "dkk",
+          "name": "کرون دانمارک",
+          "quantity": 1,
+          "price": 42270,
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 20:18"
+        },
+        {
+          "tag": "currency:jpy",
+          "symbol": "jpy",
+          "name": "ین ژاپن",
+          "quantity": 1,
+          "price": 1830,
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 20:18"
+        },
+        {
+          "tag": "currency:afn",
+          "symbol": "afn",
+          "name": "افغانی",
+          "quantity": 1,
+          "price": 4455,
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 20:18"
+        },
+        {
+          "tag": "currency:sgd",
+          "symbol": "sgd",
+          "name": "دلار سنگاپور",
+          "quantity": 1,
+          "price": 228890,
+          "change_percent": 0,
+          "change_percent_abs": 0,
+          "updated_at": "2026/12/31, 20:18"
+        },
+        {
+          "tag": "currency:kwd",
+          "symbol": "kwd",
+          "name": "دینار کویت",
+          "quantity": 1,
+          "price": 955730,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 20:18"
         }
       ]
@@ -256,19 +256,19 @@
           "name": "سکه امامی",
           "price": 255695000,
           "unit": "toman",
-          "change_percent": 0.37,
-          "change_percent_abs": 0.37,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 17:19"
         },
         {
           "tag": "gold:18ayar",
           "symbol": "18ayar",
           "name": "گرم طلا",
-          "price": 25330800,
+          "price": 25427000,
           "unit": "toman",
-          "change_percent": 0.29,
-          "change_percent_abs": 0.29,
-          "updated_at": "2026/12/31, 17:19"
+          "change_percent": 0.06,
+          "change_percent_abs": 0.06,
+          "updated_at": "2027/01/01, 02:12"
         },
         {
           "tag": "gold:usd_xau",
@@ -276,9 +276,9 @@
           "name": "انس طلا",
           "price": 3579,
           "unit": "usd",
-          "change_percent": 1.57,
-          "change_percent_abs": 1.57,
-          "updated_at": "2026/12/31, 20:53"
+          "change_percent": 0.09,
+          "change_percent_abs": 0.09,
+          "updated_at": "2027/01/01, 02:02"
         },
         {
           "tag": "gold:gerami",
@@ -296,8 +296,8 @@
           "name": "نیم سکه",
           "price": 132130000,
           "unit": "toman",
-          "change_percent": 0.98,
-          "change_percent_abs": 0.98,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 14:22"
         },
         {
@@ -306,8 +306,8 @@
           "name": "تمام سکه",
           "price": 249855000,
           "unit": "toman",
-          "change_percent": 0.56,
-          "change_percent_abs": 0.56,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 17:19"
         },
         {
@@ -316,8 +316,8 @@
           "name": "مثقال طلا",
           "price": 109728000,
           "unit": "toman",
-          "change_percent": 0.28,
-          "change_percent_abs": 0.28,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 17:19"
         },
         {
@@ -326,39 +326,39 @@
           "name": "ربع سکه",
           "price": 72530000,
           "unit": "toman",
-          "change_percent": 0.78,
-          "change_percent_abs": 0.78,
+          "change_percent": 0,
+          "change_percent_abs": 0,
           "updated_at": "2026/12/31, 14:41"
-        },
-        {
-          "tag": "gold:usd_xpd",
-          "symbol": "usd_xpd",
-          "name": "انس پالادیوم",
-          "price": 955.5,
-          "unit": "usd",
-          "change_percent": 7,
-          "change_percent_abs": 7,
-          "updated_at": "2026/12/31, 20:53"
         },
         {
           "tag": "gold:usd_xag",
           "symbol": "usd_xag",
           "name": "انس نقره",
-          "price": 42.49,
+          "price": 42.2,
           "unit": "usd",
-          "change_percent": 5.1,
-          "change_percent_abs": 5.1,
-          "updated_at": "2026/12/31, 20:53"
+          "change_percent": -0.47,
+          "change_percent_abs": 0.47,
+          "updated_at": "2027/01/01, 01:37"
         },
         {
           "tag": "gold:usd_xpt",
           "symbol": "usd_xpt",
           "name": "انس پلاتین",
-          "price": 1469.8,
+          "price": 1452.7,
           "unit": "usd",
-          "change_percent": 6.58,
-          "change_percent_abs": 6.58,
-          "updated_at": "2026/12/31, 20:53"
+          "change_percent": -0.38,
+          "change_percent_abs": 0.38,
+          "updated_at": "2027/01/01, 02:02"
+        },
+        {
+          "tag": "gold:usd_xpd",
+          "symbol": "usd_xpd",
+          "name": "انس پالادیوم",
+          "price": 951.5,
+          "unit": "usd",
+          "change_percent": -0.05,
+          "change_percent_abs": 0.05,
+          "updated_at": "2027/01/01, 01:37"
         }
       ]
     },
@@ -371,248 +371,248 @@
           "tag": "crypto:usdt",
           "symbol": "USDT",
           "name": "تتر",
-          "price": 303199,
-          "price_toman": 303199,
+          "price": 303143,
+          "price_toman": 303143,
           "price_usd": null,
-          "change_percent_toman": 1.44,
-          "change_percent_toman_abs": 1.44,
+          "change_percent_toman": 0.3,
+          "change_percent_toman_abs": 0.3,
           "change_percent_usd": null,
           "change_percent_usd_abs": null,
-          "updated_at": "2026/12/31, 20:54"
+          "updated_at": "2027/01/01, 02:15"
         },
         {
           "tag": "crypto:btc",
           "symbol": "BTC",
           "name": "بیت کوین",
-          "price": 14942468389,
-          "price_toman": 14942468389,
-          "price_usd": 49282.71,
+          "price": 14924633256,
+          "price_toman": 14924633256,
+          "price_usd": 49232.98,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 1.25,
-          "change_percent_usd_abs": 1.25,
-          "updated_at": "2026/12/31, 20:55"
-        },
-        {
-          "tag": "crypto:eth",
-          "symbol": "ETH",
-          "name": "اتریوم",
-          "price": 481198037,
-          "price_toman": 481198037,
-          "price_usd": 1587.07,
-          "change_percent_toman": null,
-          "change_percent_toman_abs": null,
-          "change_percent_usd": 1.2,
-          "change_percent_usd_abs": 1.2,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -0.27,
+          "change_percent_usd_abs": 0.27,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:xrp",
           "symbol": "XRP",
           "name": "ریپل",
-          "price": 223640,
-          "price_toman": 223640,
-          "price_usd": 0.7376,
+          "price": 223992,
+          "price_toman": 223992,
+          "price_usd": 0.7389,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -1.2,
-          "change_percent_usd_abs": 1.2,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -1.5,
+          "change_percent_usd_abs": 1.5,
+          "updated_at": "2027/01/01, 02:16"
+        },
+        {
+          "tag": "crypto:eth",
+          "symbol": "ETH",
+          "name": "اتریوم",
+          "price": 483591902,
+          "price_toman": 483591902,
+          "price_usd": 1595.26,
+          "change_percent_toman": null,
+          "change_percent_toman_abs": null,
+          "change_percent_usd": 1.19,
+          "change_percent_usd_abs": 1.19,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:bnb",
           "symbol": "BNB",
           "name": "بایننس کوین",
-          "price": 140284113,
-          "price_toman": 140284113,
-          "price_usd": 462.68,
+          "price": 139736797,
+          "price_toman": 139736797,
+          "price_usd": 460.96,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 1.12,
-          "change_percent_usd_abs": 1.12,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": 0.33,
+          "change_percent_usd_abs": 0.33,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:bch",
           "symbol": "BCH",
           "name": "بیت کوین کش",
-          "price": 55370201,
-          "price_toman": 55370201,
-          "price_usd": 182.62,
+          "price": 55635835,
+          "price_toman": 55635835,
+          "price_usd": 183.53,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -0.04,
-          "change_percent_usd_abs": 0.04,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": 0.02,
+          "change_percent_usd_abs": 0.02,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:trx",
           "symbol": "TRX",
           "name": "ترون",
-          "price": 87048,
-          "price_toman": 87048,
-          "price_usd": 0.2871,
+          "price": 86244,
+          "price_toman": 86244,
+          "price_usd": 0.2845,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 0.26,
-          "change_percent_usd_abs": 0.26,
-          "updated_at": "2026/12/31, 20:55"
-        },
-        {
-          "tag": "crypto:ltc",
-          "symbol": "LTC",
-          "name": "لایت کوین",
-          "price": 12170408,
-          "price_toman": 12170408,
-          "price_usd": 40.14,
-          "change_percent_toman": null,
-          "change_percent_toman_abs": null,
-          "change_percent_usd": 1.43,
-          "change_percent_usd_abs": 1.43,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -0.34,
+          "change_percent_usd_abs": 0.34,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:doge",
           "symbol": "DOGE",
           "name": "دوج کوین",
-          "price": 14008,
-          "price_toman": 14008,
-          "price_usd": 0.0462,
+          "price": 13975,
+          "price_toman": 13975,
+          "price_usd": 0.0461,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -0.13,
-          "change_percent_usd_abs": 0.13,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -0.86,
+          "change_percent_usd_abs": 0.86,
+          "updated_at": "2027/01/01, 02:16"
+        },
+        {
+          "tag": "crypto:ltc",
+          "symbol": "LTC",
+          "name": "لایت کوین",
+          "price": 12049934,
+          "price_toman": 12049934,
+          "price_usd": 39.75,
+          "change_percent_toman": null,
+          "change_percent_toman_abs": null,
+          "change_percent_usd": 0.18,
+          "change_percent_usd_abs": 0.18,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:sol",
           "symbol": "SOL",
           "name": "سولانا",
-          "price": 18028213,
-          "price_toman": 18028213,
-          "price_usd": 59.46,
+          "price": 18155234,
+          "price_toman": 18155234,
+          "price_usd": 59.89,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 0.07,
-          "change_percent_usd_abs": 0.07,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": 0.44,
+          "change_percent_usd_abs": 0.44,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:xmr",
           "symbol": "XMR",
           "name": "مونرو",
-          "price": 119830309,
-          "price_toman": 119830309,
-          "price_usd": 395.22,
+          "price": 119890025,
+          "price_toman": 119890025,
+          "price_usd": 395.49,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 2.86,
-          "change_percent_usd_abs": 2.86,
-          "updated_at": "2026/12/31, 20:55"
-        },
-        {
-          "tag": "crypto:dash",
-          "symbol": "DASH",
-          "name": "دش",
-          "price": 10290574,
-          "price_toman": 10290574,
-          "price_usd": 33.94,
-          "change_percent_toman": null,
-          "change_percent_toman_abs": null,
-          "change_percent_usd": 2.42,
-          "change_percent_usd_abs": 2.42,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": 1.86,
+          "change_percent_usd_abs": 1.86,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:eos",
           "symbol": "EOS",
           "name": "ایاس",
-          "price": 16585,
-          "price_toman": 16585,
+          "price": 16582,
+          "price_toman": 16582,
           "price_usd": 0.0547,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -0.4,
-          "change_percent_usd_abs": 0.4,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": 1.67,
+          "change_percent_usd_abs": 1.67,
+          "updated_at": "2027/01/01, 02:16"
+        },
+        {
+          "tag": "crypto:dash",
+          "symbol": "DASH",
+          "name": "دش",
+          "price": 10137102,
+          "price_toman": 10137102,
+          "price_usd": 33.44,
+          "change_percent_toman": null,
+          "change_percent_toman_abs": null,
+          "change_percent_usd": -1.09,
+          "change_percent_usd_abs": 1.09,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:dot",
           "symbol": "DOT",
           "name": "پولکادات",
-          "price": 158209,
-          "price_toman": 158209,
-          "price_usd": 0.5218,
+          "price": 157513,
+          "price_toman": 157513,
+          "price_usd": 0.5196,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -1.29,
-          "change_percent_usd_abs": 1.29,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -2.1,
+          "change_percent_usd_abs": 2.1,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:ton",
           "symbol": "TON",
           "name": "تون کوین",
-          "price": 206266,
-          "price_toman": 206266,
-          "price_usd": 0.6803,
+          "price": 208380,
+          "price_toman": 208380,
+          "price_usd": 0.6874,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -0.93,
-          "change_percent_usd_abs": 0.93,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": 0.33,
+          "change_percent_usd_abs": 0.33,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:ada",
           "symbol": "ADA",
           "name": "کاردانو",
-          "price": 37657,
-          "price_toman": 37657,
+          "price": 37650,
+          "price_toman": 37650,
           "price_usd": 0.1242,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 0.21,
-          "change_percent_usd_abs": 0.21,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -0.22,
+          "change_percent_usd_abs": 0.22,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:avax",
           "symbol": "AVAX",
           "name": "اوالانچ",
-          "price": 1663350,
-          "price_toman": 1663350,
-          "price_usd": 5.486,
+          "price": 1670318,
+          "price_toman": 1670318,
+          "price_usd": 5.51,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -0.97,
-          "change_percent_usd_abs": 0.97,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -1.03,
+          "change_percent_usd_abs": 1.03,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:fil",
           "symbol": "FIL",
           "name": "فایل کوین",
-          "price": 135863,
-          "price_toman": 135863,
-          "price_usd": 0.4481,
+          "price": 136202,
+          "price_toman": 136202,
+          "price_usd": 0.4493,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 1.5,
-          "change_percent_usd_abs": 1.5,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": 0.54,
+          "change_percent_usd_abs": 0.54,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:xlm",
           "symbol": "XLM",
           "name": "استلار",
-          "price": 32139,
-          "price_toman": 32139,
-          "price_usd": 0.106,
+          "price": 32163,
+          "price_toman": 32163,
+          "price_usd": 0.1061,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -1.94,
-          "change_percent_usd_abs": 1.94,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -1.19,
+          "change_percent_usd_abs": 1.19,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:vet",
@@ -620,77 +620,77 @@
           "name": "وی چین",
           "price": 1170,
           "price_toman": 1170,
-          "price_usd": 0.00385885,
+          "price_usd": 0.00385956,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -3.88,
-          "change_percent_usd_abs": 3.88,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -0.29,
+          "change_percent_usd_abs": 0.29,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:shib",
           "symbol": "SHIB",
           "name": "شیبا اینو",
-          "price": 0.8944,
-          "price_toman": 0.8944,
-          "price_usd": 2.95e-06,
+          "price": 0.8973,
+          "price_toman": 0.8973,
+          "price_usd": 2.96e-06,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -3.28,
-          "change_percent_usd_abs": 3.28,
-          "updated_at": "2026/12/31, 20:51"
+          "change_percent_usd": -1.66,
+          "change_percent_usd_abs": 1.66,
+          "updated_at": "2027/01/01, 02:01"
         },
         {
           "tag": "crypto:link",
           "symbol": "LINK",
           "name": "چین لینک",
-          "price": 2241550,
-          "price_toman": 2241550,
-          "price_usd": 7.393,
+          "price": 2254474,
+          "price_toman": 2254474,
+          "price_usd": 7.437,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": -0.51,
-          "change_percent_usd_abs": 0.51,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -1,
+          "change_percent_usd_abs": 1,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:matic",
           "symbol": "MATIC",
           "name": "متیک - پولیگان",
-          "price": 38385,
-          "price_toman": 38385,
-          "price_usd": 0.1266,
+          "price": 38014,
+          "price_toman": 38014,
+          "price_usd": 0.1254,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 0.28,
-          "change_percent_usd_abs": 0.28,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -0.06,
+          "change_percent_usd_abs": 0.06,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:atom",
           "symbol": "ATOM",
           "name": "کازموس",
-          "price": 289100,
-          "price_toman": 289100,
-          "price_usd": 0.9535,
+          "price": 288804,
+          "price_toman": 288804,
+          "price_usd": 0.9527,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 4.77,
-          "change_percent_usd_abs": 4.77,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": 4.39,
+          "change_percent_usd_abs": 4.39,
+          "updated_at": "2027/01/01, 02:16"
         },
         {
           "tag": "crypto:uni",
           "symbol": "UNI",
           "name": "یونی سواپ",
-          "price": 1458690,
-          "price_toman": 1458690,
-          "price_usd": 4.811,
+          "price": 1459634,
+          "price_toman": 1459634,
+          "price_usd": 4.815,
           "change_percent_toman": null,
           "change_percent_toman_abs": null,
-          "change_percent_usd": 0.89,
-          "change_percent_usd_abs": 0.89,
-          "updated_at": "2026/12/31, 20:55"
+          "change_percent_usd": -1.23,
+          "change_percent_usd_abs": 1.23,
+          "updated_at": "2027/01/01, 02:16"
         }
       ]
     },
@@ -703,11 +703,11 @@
           "tag": "commodity:usd_brent",
           "symbol": "usd_brent",
           "name": "نفت برنت",
-          "price": 90.058,
+          "price": 90.21,
           "unit": "usd",
-          "change_percent": 6.42,
-          "change_percent_abs": 6.42,
-          "updated_at": "2026/12/31, 20:53"
+          "change_percent": 0.11,
+          "change_percent_abs": 0.11,
+          "updated_at": "2027/01/01, 02:12"
         }
       ]
     }
