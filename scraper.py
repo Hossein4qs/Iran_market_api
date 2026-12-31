@@ -6,6 +6,7 @@
 (برای ساخت نمودار قیمت).
 """
 import json
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -14,6 +15,7 @@ from pathlib import Path
 import requests
 
 from sources import SOURCES
+from sources.common import ascii_digits
 from sources.tags import make_tag
 
 OUT = Path("data")
@@ -50,6 +52,26 @@ def load_previous(src_id):
         return {}
 
 
+def is_junk(symbol):
+    """نمادِ تماماً عددی یعنی پارسر به‌جای نام، یک قیمت خوانده است."""
+    return bool(re.fullmatch(r"[\d.,_%+-]*", ascii_digits(str(symbol))))
+
+
+def validate(src, category, items):
+    """اگر خروجی پارسر قابل‌اعتماد نباشد RuntimeError می‌دهد."""
+    min_items = src.MIN_ITEMS.get(category, 1)
+    if len(items) < min_items:
+        raise RuntimeError(f"فقط {len(items)} ردیف پیدا شد (حداقل {min_items})؛ "
+                           "ساختار صفحه احتمالاً عوض شده")
+    junk = [it["symbol"] for it in items if is_junk(it["symbol"])]
+    if junk:
+        raise RuntimeError(f"نماد عددی ({junk[0]})؛ ستون‌ها اشتباه خوانده شده‌اند")
+    required = set(getattr(src, "REQUIRED", {}).get(category, ()))
+    missing = required - {str(it["symbol"]).lower() for it in items}
+    if missing:
+        raise RuntimeError(f"نمادهای ضروری پیدا نشدند: {', '.join(sorted(missing))}")
+
+
 def scrape_source(session, src):
     """-> (دیکشنری فایل منبع، تعداد دسته‌های ناموفق)"""
     prev_cats = load_previous(src.ID)
@@ -64,12 +86,12 @@ def scrape_source(session, src):
                 pages[url] = fetch(session, url)
             html = pages[url]
             items, site_updated = src.parse_page(category, html)
-            min_items = src.MIN_ITEMS.get(category, 1)
-            if len(items) < min_items:
+            try:
+                validate(src, category, items)
+            except RuntimeError:
                 DEBUG.mkdir(exist_ok=True)
                 (DEBUG / f"{src.ID}_{category}.html").write_text(html, encoding="utf-8")
-                raise RuntimeError(f"فقط {len(items)} ردیف پیدا شد (حداقل {min_items}) "
-                                   "؛ ساختار صفحه احتمالاً عوض شده")
+                raise
             # tag همیشه اولین کلید آیتم است
             items = [{"tag": make_tag(category, it["symbol"]), **it} for it in items]
             categories[category] = {"title": title, "url": url,
@@ -79,7 +101,8 @@ def scrape_source(session, src):
             print(f"::warning::{src.ID}/{category}: {e}", file=sys.stderr)
             failed += 1
             old = prev_cats.get(category, {"title": title, "items": []})
-            categories[category] = {**old, "stale": True, "error": str(e)[:300]}
+            kept = [it for it in old["items"] if not is_junk(it.get("symbol", ""))]
+            categories[category] = {**old, "items": kept, "stale": True, "error": str(e)[:300]}
         if fetched:
             time.sleep(1.5)
     return categories, failed
@@ -135,12 +158,12 @@ def append_history(src_id, categories, now):
 def main():
     OUT.mkdir(exist_ok=True)
     HISTORY.mkdir(exist_ok=True)
-    dead = []  # منابعی که هیچ دسته‌شان خوانده نشد (فایل‌شان دست نمی‌خورد)
+    total_failed = 0  # تعداد دسته‌های ناموفق در همه‌ی منابع
     with requests.Session() as session:
         for src in SOURCES:
             categories, failed = scrape_source(session, src)
+            total_failed += failed
             if failed == len(src.PAGES):
-                dead.append(src.ID)
                 print(f"::error::[{src.ID}] هیچ دسته‌ای خوانده نشد؛ data/{src.ID}.json تغییر نکرد.",
                       file=sys.stderr)
                 continue
@@ -156,8 +179,10 @@ def main():
             hist = append_history(src.ID, categories, now)
             print(f"✓ [{src.ID}] {total} قیمت ذخیره شد، {hist} نقطه به تاریخچه اضافه شد"
                   + (f" ({failed} دسته ناموفق)" if failed else ""), file=sys.stderr)
-    if dead:
-        sys.exit(1)  # بعد از ذخیره‌ی منابع سالم، اجرا را قرمز کن تا خبردار شوی
+    if total_failed:
+        # بعد از ذخیره‌ی داده‌های سالم، اجرا را قرمز کن تا خرابی بی‌خبر نماند
+        print(f"::error::{total_failed} دسته خوانده نشد (جزئیات در هشدارهای بالا)", file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":

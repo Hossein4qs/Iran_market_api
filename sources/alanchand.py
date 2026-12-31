@@ -1,10 +1,15 @@
-"""منبع: alanchand.com  (صفحه‌ها سمت سرور رندر می‌شوند؛ فقط جدول HTML خوانده می‌شود)"""
+"""منبع: alanchand.com  (صفحه‌ها سمت سرور رندر می‌شوند)
+
+دو قاعده‌ای که جلوی ذخیره‌ی بی‌صدای داده‌ی غلط را می‌گیرد:
+- نماد هر ردیف از لینک خودش خوانده می‌شود (مثلاً /currencies-price/usd)، نه از متن خانه‌ها.
+- ستون‌های جدول از روی عنوانشان پیدا می‌شوند، نه از روی شماره؛ پس جابه‌جا شدنشان مشکلی ندارد.
+"""
 import re
 import sys
 
-from .common import (FA_RE, NUM_RE, ascii_digits, cell_text, direction, link_slug,
-                     norm, parse_table_page, signed, split_price_cell, to_number)
-from .tags import currency_symbol, gold_symbol
+from bs4 import BeautifulSoup
+
+from .common import FA_RE, ascii_digits, cell_text, direction, norm, signed, to_number
 
 ID = "alanchand"          # نام فایل خروجی: data/alanchand.json
 NAME = "الان چند"
@@ -14,103 +19,186 @@ PAGES = {                 # دسته -> (عنوان، مسیر صفحه)
     "gold": ("طلا و سکه", "/gold-price"),
     "crypto": ("ارز دیجیتال", "/crypto-price"),
 }
-# حداقل تعداد ردیف‌های قابل‌قبول؛ کمتر از این یعنی ساختار صفحه عوض شده
-MIN_ITEMS = {"currency": 10, "gold": 4, "crypto": 10}
+# حداقل تعداد ردیف و نمادهایی که حتماً باید باشند؛ وگرنه دسته «ناموفق» حساب می‌شود
+MIN_ITEMS = {"currency": 30, "gold": 8, "crypto": 25}
+REQUIRED = {"currency": ("usd", "eur"), "gold": ("18ayar", "sekkeh"), "crypto": ("usdt", "btc")}
+
+# فقط slugهایی که با نماد پروژه فرق دارند
+CURRENCY_SLUGS = {"usd-hav": "usd_hawala", "eur-hav": "eur_hawala",
+                  "usd-ist": "usd_istanbul", "eur-ist": "eur_istanbul"}
+GOLD_SLUGS = {"bahar": "sekkeh_bahar", "sek": "gerami", "xag": "usd_xag",
+              "xpt": "usd_xpt", "xpd": "usd_xpd", "xrh": "usd_xrh"}
+
+VALUE_TOKEN = re.compile(r"[\d.,%+\-$()▲▼—–]+")
+UPDATED_RE = re.compile(r"(?:به\u200c?روزرسانی قیمت\u200c?ها|آخرین\s*بروز\s*رسانی)\s*:?\s*"
+                        r"(\d{1,2}:\d{2}\D{3,25}\d{1,2}\D{3,15}\d{4})")
 
 
+def slug_of(el, section):
+    """slug از لینک /<section>/<slug> (خود el یا داخل آن)؛ لینک آرشیو و مشابه حساب نمی‌شود."""
+    for a in ([el] if el.name == "a" else el.find_all("a", href=True)):
+        m = re.search(rf"/{section}/([A-Za-z0-9_-]+)/?(?:[?#].*)?$", a.get("href", ""))
+        if m:
+            return m.group(1).lower()
+    return None
 
-# ---------- پارسرهای هر دسته (هر کدام یک <tr> می‌گیرند؛ ردیف نامربوط -> None) ----------
+
+def table_rows(soup, section, required, optional):
+    """ردیف‌های همه‌ی جدول‌هایی که ستون‌های required را دارند -> (slug، {کلید: خانه})
+
+    required/optional: {کلید: بخشی از عنوان ستون}. خانه‌ی نام معمولاً <th> است.
+    """
+    seen = set()
+    for table in soup.find_all("table"):
+        rows = table.find_all("tr")
+        if not rows:
+            continue
+        titles = [norm(cell_text(c)) for c in rows[0].find_all(["th", "td"], recursive=False)]
+        index = {"name": 0}
+        for key, label in {**required, **optional}.items():
+            i = next((i for i, t in enumerate(titles) if norm(label) in t), None)
+            if i is not None:
+                index[key] = i
+        if not set(required) <= set(index):
+            continue
+        for row in rows[1:]:
+            cells = row.find_all(["th", "td"], recursive=False)
+            if len(cells) <= max(index.values()):   # ردیف تبلیغ
+                continue
+            slug = slug_of(row, section)
+            if slug and slug not in seen:
+                seen.add(slug)
+                yield slug, {key: cells[i] for key, i in index.items()}
+
+
+def change(el, text):
+    """متن تغییر -> (قدر مطلق درصد، درصد علامت‌دار)"""
+    pct = to_number(text)
+    return pct, signed(pct, direction(el, text, pct))
+
+
 def per_unit(v, qty):
     """قیمت یک واحد؛ عدد صحیح اگر ممکن باشد."""
     v = v / qty
     return int(v) if float(v).is_integer() else round(v, 6)
 
 
-def parse_currency_row(row, cells):
-    if len(cells) < 3:
-        return None
-    name = cell_text(cells[0])
-    buy, sell = to_number(cell_text(cells[1])), to_number(cell_text(cells[2]))
-    if not name or buy is None or sell is None:
-        return None
-    found = currency_symbol(name)
-    if found:
-        symbol, qty = found
-    else:
-        print(f"  ! ارز ناشناخته (نماد حدسی): {name}", file=sys.stderr)
-        symbol, qty = norm(name), 1
-    per_usd = to_number(cell_text(cells[3])) if len(cells) > 3 else None
-    # قیمت همه‌ی ارزها برای «یک واحد» است؛ «صد ین» و مشابه‌اش بر ۱۰۰ تقسیم می‌شود
-    buy, sell = per_unit(buy, qty), per_unit(sell, qty)
-    return {"symbol": symbol, "name": name, "quantity": 1,
+# ---------- ارز ----------
+def parse_currency(soup):
+    items = []
+    for slug, c in table_rows(soup, "currencies-price",
+                              {"sell": "فروش", "buy": "خرید"},
+                              {"change": "تغییر", "per_usd": "یک دلار"}):
+        name = re.sub(r"\s*[A-Z][A-Z0-9-]*$", "", cell_text(c["name"]))  # حذف کد «USD»
+        qty = 100 if re.match(r"صد\s", name) else 1      # «صد ین» -> قیمت یک ین
+        buy, sell = to_number(cell_text(c["buy"])), to_number(cell_text(c["sell"]))
+        # خرید و فروش نزدیک هم‌اند؛ اختلاف زیاد یعنی ستون اشتباه خوانده شده
+        if not name or not buy or not sell or not 0.75 <= buy / sell <= 1.01:
+            print(f"  ! ردیف ارز {slug} نامعتبر (خرید={buy}، فروش={sell})", file=sys.stderr)
+            continue
+        buy, sell = per_unit(buy, qty), per_unit(sell, qty)
+        pct, chg = change(c["change"], cell_text(c["change"])) if "change" in c else (None, None)
+        items.append({
+            "symbol": CURRENCY_SLUGS.get(slug, slug.replace("-", "_")),
+            "name": name, "quantity": 1,
             "buy": buy, "sell": sell,
             "price": per_unit((buy + sell) / 2, 1),     # price = میانگین خرید و فروش
-            "per_usd": per_usd}
+            "per_usd": to_number(cell_text(c["per_usd"])) if "per_usd" in c else None,
+            "change_percent": chg, "change_percent_abs": pct})
+    return items
 
 
-def parse_gold_row(row, cells):
-    if len(cells) < 2:
+# ---------- طلا و سکه ----------
+def split_row(text):
+    """«سکه بهار آزادی ۲۴۹,۰۰۰,۰۰۰ ۰.۰۰% …» -> (نام، [مقدارها])
+
+    مقدارها از انتهای متن جدا می‌شوند، چون خود نام هم عدد دارد («طلای ۱۸ عیار»).
+    """
+    tokens = text.split()
+    i = len(tokens)
+    while i and VALUE_TOKEN.fullmatch(ascii_digits(tokens[i - 1])):
+        i -= 1
+    values, arrow = [], ""
+    for t in tokens[i:]:
+        if t in ("▲", "▼", "+"):
+            arrow += t
+        elif not t.startswith("("):      # «(۴۶,۱۷۰)» مبلغ تغییر است
+            values.append(arrow + t)
+            arrow = ""
+    return " ".join(tokens[:i]), values
+
+
+def signed_number(text):
+    v = to_number(text)
+    if v is None:
         return None
-    name = cell_text(cells[0])
-    ptxt = cell_text(cells[1])
-    price, pct, unit = split_price_cell(ptxt)
-    if not name or price is None:
-        return None
-    d = direction(cells[1], ptxt, pct)
-    # اول نماد مشترک (tags.py)، بعد slug لینک ردیف
-    symbol = gold_symbol(name) or link_slug(row, "/gold-price")
-    if not symbol:
-        print(f"  ! آیتم طلای ناشناخته (نماد حدسی): {name}", file=sys.stderr)
-        symbol = norm(name)
-    real = bubble = bubble_pct = None
-    if len(cells) > 2:
-        real = to_number(cell_text(cells[2]))
-    if len(cells) > 3:
-        btxt = ascii_digits(cell_text(cells[3]))
-        nums = NUM_RE.findall(btxt)
-        if len(nums) >= 2:
-            bubble, bubble_pct = to_number(nums[0]), to_number(nums[1])
-    return {"symbol": symbol, "name": name, "price": price,
-            "unit": unit or "toman", "change_percent": signed(pct, d),
-            "change_percent_abs": pct, "real_price": real,
-            "bubble": bubble, "bubble_percent": bubble_pct}
+    return -v if "-" in ascii_digits(text) or "▼" in text else v
 
 
-def parse_crypto_row(row, cells):
-    if len(cells) < 3:
-        return None
-    img = cells[0].find("img", src=re.compile(r"/crypto/[^/]+\.\w+"))
-    toman_txt, usd_txt = cell_text(cells[1]), cell_text(cells[2])
-    p_toman, pct_toman, _ = split_price_cell(toman_txt)
-    p_usd, pct_usd, _ = split_price_cell(usd_txt)
-    if p_usd is None and p_toman is None:
-        return None
-    tokens = cell_text(cells[0]).split()
-    fa, en = [], []
-    for t in tokens:
-        (en if (en or not FA_RE.search(t)) else fa).append(t)
-    symbol = None
-    if img:
-        symbol = re.search(r"/crypto/([^/.]+)\.", img["src"]).group(1).upper()
-    elif en:
-        symbol = en[-1].upper()
-    if not symbol:
-        return None
-    if en and en[-1].upper() == symbol:
-        en = en[:-1]
-    d_t, d_u = direction(cells[1], toman_txt, pct_toman), direction(cells[2], usd_txt, pct_usd)
-    return {"symbol": symbol, "name": " ".join(fa) or None, "name_en": " ".join(en) or None,
-            # قیمت تومانی ۰ یعنی بازار داخلی آن را پوشش نمی‌دهد
-            "price": p_toman or None,        # قیمت اصلی = تومان؛ قیمت دلاری جدا در price_usd
-            "price_toman": p_toman or None,
-            "change_percent_toman": signed(pct_toman, d_t), "change_percent_toman_abs": pct_toman,
-            "price_usd": p_usd,
-            "change_percent_usd": signed(pct_usd, d_u), "change_percent_usd_abs": pct_usd}
+def parse_gold(soup):
+    """هر قلم یک لینک /gold-price/<slug> است (ردیف جدول یا ردیف‌ِ ساخته‌شده با div)."""
+    items, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        slug = slug_of(a, "gold-price")
+        if not slug:
+            continue
+        symbol = GOLD_SLUGS.get(slug, slug.replace("-", "_"))
+        if symbol in seen:
+            continue
+        name, values = split_row(cell_text(a.find_parent("tr") or a))
+        ounce = symbol.startswith("usd_")
+        # بازار ایران: قیمت، تغییر، قیمت واقعی، حباب، حباب٪  |  انس جهانی: قیمت، تغییر
+        # منوها و کارت‌های بالای صفحه این شکل را ندارند و رد می‌شوند
+        if not name or len(values) != (2 if ounce else 5):
+            continue
+        price = to_number(values[0])
+        if not price or not ("%" in ascii_digits(values[1]) or values[1] in ("-", "—", "–")):
+            continue
+        seen.add(symbol)
+        pct, chg = change(a, values[1])
+        items.append({
+            "symbol": symbol, "name": name, "price": price,
+            "unit": "usd" if ounce else "toman",
+            "change_percent": chg, "change_percent_abs": pct,
+            "real_price": None if ounce else to_number(values[2]),
+            "bubble": None if ounce else signed_number(values[3]),
+            "bubble_percent": None if ounce else signed_number(values[4])})
+    return items
 
 
-ROW_PARSERS = {"currency": parse_currency_row, "gold": parse_gold_row, "crypto": parse_crypto_row}
+# ---------- رمزارز ----------
+def parse_crypto(soup):
+    items = []
+    for slug, c in table_rows(soup, "crypto-price",
+                              {"toman": "تومان", "usd": "دلار"}, {"change": "تغییر"}):
+        symbol = slug.upper()
+        fa, en = [], []
+        for t in cell_text(c["name"]).replace("·", " ").split():
+            (en if (en or not FA_RE.search(t)) else fa).append(t)
+        if en and en[-1].upper() == symbol:
+            en = en[:-1]
+        # قیمت تومانی ۰ یعنی بازار داخلی آن را پوشش نمی‌دهد
+        toman = to_number(cell_text(c["toman"])) or None
+        usd = to_number(cell_text(c["usd"]))
+        if toman is None and usd is None:
+            continue
+        pct, chg = change(c["change"], cell_text(c["change"])) if "change" in c else (None, None)
+        items.append({
+            "symbol": symbol, "name": " ".join(fa) or None, "name_en": " ".join(en) or None,
+            "price": toman, "price_toman": toman,
+            # سایت فعلاً فقط یک «تغییر ۲۴ ساعته» می‌دهد (تغییر قیمت تومانی)
+            "change_percent_toman": chg, "change_percent_toman_abs": pct,
+            "price_usd": usd,
+            "change_percent_usd": None, "change_percent_usd_abs": None})
+    return items
+
+
+PARSERS = {"currency": parse_currency, "gold": parse_gold, "crypto": parse_crypto}
 
 
 def parse_page(category, html):
     """-> (items, site_updated)"""
-    return parse_table_page(html, ROW_PARSERS[category])
+    soup = BeautifulSoup(html, "lxml")
+    items = PARSERS[category](soup)
+    m = UPDATED_RE.search(ascii_digits(cell_text(soup)))
+    return items, m.group(1).strip() if m else None

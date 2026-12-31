@@ -2,8 +2,8 @@
 """وارد کردن تاریخچه‌ی ریال نرخ از endpoint صفحه‌ی نمودارش به history/rialnerkh/*.csv
 
 اجرا از ریشه‌ی پروژه؛ بدون نیاز به GitHub یا data/rialnerkh.json:
-    python import_rialnerkh.py                 # همه‌ی کدها
-    python import_rialnerkh.py --only USD,EUR  # فقط چند کد (برای تست)
+    python history_rialnerkh.py                 # همه‌ی کدها
+    python history_rialnerkh.py --only USD,EUR  # فقط چند کد (برای تست)
 
 قالب خروجی همان history/<منبع>/<دسته>_<نماد>.csv با ستون‌های ts,price است.
 نقطه‌ها فقط *قبل از* اولین ردیف فایل‌های موجود اضافه می‌شوند؛ پس اجرای دوباره
@@ -18,6 +18,8 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+
+from sources.rialnerkh import classify
 
 SRC = "rialnerkh"
 API = "https://www.rialnerkh.com/wp-json/rialnerkh/v1/navasan-history/{code}?days={days}"
@@ -80,33 +82,19 @@ def parse_rows(rows):
     return sorted(out.items())
 
 
-# نگاشت مستقل کدهای API به tag خروجی؛ نیازی به data/rialnerkh.json یا GitHub نیست.
-# برای کدهای معمول، نام فایل از category و کد ساخته می‌شود.
-CURRENCY_CODES = set("""
-USD EUR GBP AED_NOTE TRY JPY AUD NZD CAD SGD CHF PKR AZN NOK SEK DKK KWD OMR RUB BRL THB AFN INR CNY MYR GEL
-USD_SHERKAT USD_SHAKHS AED EUR_HAV GBP_HAV HAV_CAD_CHEQUE AUD_HAV MYR_HAV CNY_HAV TRY_HAV JPY_HAV
-""".split())
-CRYPTO_CODES = set("""
-BTC ETH XRP BCH EOS BNB USDT
-""".split())
-GOLD_CODES = set("""
-XAU USD_XAU 18AYAR SEKKEH BAHAR NIM ROB ABSHODEH GERAMI
-BUB_SEKKEH BUB_BAHAR BUB_NIM BUB_ROB BUB_18AYAR BUB_GERAMI
-""".split())
-
-def match_tag(code, tags=None):
-    """ساخت tag به‌صورت محلی، بدون فایل جانبی یا اتصال به GitHub."""
+# نماد همان‌طور ساخته می‌شود که scraper.py می‌سازد، تا تاریخچه‌ی هر قلم در یک فایل بماند.
+def match_tag(code):
+    """کد API -> tag پروژه (مثلاً BAHAR -> gold:sekkeh_bahar)."""
     if code in ALIASES:
         return ALIASES[code]
-    if code in CURRENCY_CODES:
-        category = "currency"
-    elif code in CRYPTO_CODES or code.startswith("MEX_"):
-        category = "crypto"
-    elif code in GOLD_CODES:
-        category = "gold"
-    else:
+    found = classify(code.lower())
+    if found is None:
         return None
-    return f"{category}:{code.lower()}"
+    category, symbol = found
+    if category == "bubble":   # حباب‌ها مثل قبل در gold_bub_*.csv
+        return f"gold:{code.lower()}"
+    return f"{category}:{symbol}"
+
 
 def merge_write(path, pts):
     existing = []
