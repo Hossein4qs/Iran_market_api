@@ -78,6 +78,9 @@ const COLS = {
              ["قیمت", i => num(i.price) + (i.unit === "usd" ? " $" : " تومان")],
              ["تغییر", i => chgi(i, i.change_percent, i.change_percent_abs)],
              ["قیمت واقعی", i => num(i.real_price)], ["حباب", i => i.bubble_percent != null ? num(i.bubble_percent) + "٪" : num(i.bubble)]],
+  commodity: [["نام", i => `${esc(i.name)}<span class="sym" title="${esc(i.tag)}">${esc(i.tag)}</span>`],
+             ["قیمت", i => num(i.price) + (i.unit === "usd" ? " $" : " تومان")],
+             ["تغییر", i => chgi(i, i.change_percent, i.change_percent_abs)]],
   official: [["نام", i => `${esc(i.name)}<span class="sym" title="${esc(i.tag)}">${esc(i.tag)}</span>`],
              ["قیمت", i => num(i.price)], ["ساعت", i => esc(i.time || "—")]],
   crypto:   [["نام", i => `${esc(i.name)}<span class="sym" title="${esc(i.tag)}">${esc(i.tag)}</span>`],
@@ -87,7 +90,7 @@ const COLS = {
 let data = [], curSrc, curCat;
 
 // فایل هر منبع data/<id>.json است؛ با افزودن منبع جدید، id آن را اینجا هم اضافه کن
-const SOURCE_IDS = ["rialnerkh", "alanchand"];
+const SOURCE_IDS = ["rialnerkh", "alanchand", "baha24"];
 
 async function loadSource(id) {
   const r = await fetch(`data/${id}.json?t=${Date.now()}`);
